@@ -48,6 +48,8 @@ Viral Idea Radar dashboard (https://claude.ai/artifact/98fJKAJz1xUpqrpcQ9TxKo).
    adds a line break that makes YouTube reject the key). Run it on demand with
    `gh workflow run collect-signals --repo texdavison/viral-radar`. The old Windows task `ViralRadarCollector`
    is disabled (it never ran reliably: it only works while signed in, awake, and, by default, on AC power).
+   GitHub only fires some scheduled slots (observed 3-4 of 8 a day), so extra slots sit before each scan; worst
+   case if every slot fires is about 11 runs/day, still inside the YouTube quota.
    Don't re-enable it alongside Actions; both write `signals/` and would conflict. GitHub pauses scheduled
    workflows in a public repo after 60 days with no repo activity: if the file stops updating, re-enable the
    workflow in the Actions tab. `run.ps1` still works for a manual local run (it pulls first).
