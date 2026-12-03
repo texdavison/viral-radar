@@ -1,0 +1,5 @@
+EXTRA SIGNALS AND HOW TO USE THEM (maintained by the owner in GitHub)
+
+At the start of every run, fetch https://raw.githubusercontent.com/texdavison/viral-radar/main/CLOUD_SCAN_ADDENDUM.md and follow the instructions in the fenced block. They describe the extra keys in signals/latest.json (topics, fit, lifecycle, saturation, competitor_outliers, format_playbook, instagram_analysis), how fresh the file must be, how to score with them, how to write the idea package, and which dashboard fields to fill. Those instructions replace any earlier pasted copy of the extra-signals instructions in this task: if the two disagree, follow the fetched file. The file is the owner's own, in the same repo as signals/latest.json.
+
+If the fetch fails, say so in the run's notes ("addendum fetch failed") and carry on with your normal process using the instructions already in this task.

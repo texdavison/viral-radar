@@ -13,7 +13,10 @@ Viral Idea Radar dashboard (https://claude.ai/artifact/98fJKAJz1xUpqrpcQ9TxKo).
   for GB/CA/AU not yet trending in the US (`google_trends_intl`), and `instagram_analysis` (outlier scores,
   rates and caption-trait lift computed from the account's own reels).
   Every source is optional and fails soft; errors are listed in `signals/latest.json`.
-  The cloud scan needs `CLOUD_SCAN_ADDENDUM.md` pasted into its instructions to use the new keys.
+  The cloud scan reads `CLOUD_SCAN_ADDENDUM.md` from GitHub at the start of every run (its task holds only the
+  short bootstrap line in `CLOUD_SCAN_BOOTSTRAP.txt`), so edit that file and push to change how the scan uses
+  the data; nothing needs pasting. The file carries an `ADDENDUM VERSION:` string that the scan writes to each
+  `runs` doc as `addendum_version`: bump it on every edit, then check the latest run to confirm it took effect.
 - `topics.py`: the topic engine. Merges the same subject across sources (`topics[]`, token-overlap
   matching), tracks heat per topic in `signals/topic_history.json` (committed, compact) to label
   emerging/rising/peaking/fading, flags risky topics, and summarizes YouTube Shorts saturation.
@@ -81,4 +84,5 @@ If Meta's current flow or metric names differ from this, follow Meta's current d
 ## Rules
 - Never commit `.env`, tokens or keys. Never print tokens in chat.
 - Keep `collect.py` standard-library only.
-- Don't change the shape of `signals/latest.json` without also updating the cloud scan's instructions.
+- Don't change the shape of `signals/latest.json` without also updating the cloud scan's instructions
+  (`CLOUD_SCAN_ADDENDUM.md`, and bump its version).

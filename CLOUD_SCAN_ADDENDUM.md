@@ -1,9 +1,23 @@
-# Paste into the "Viral Idea Radar scan" cloud task instructions
+# Viral Idea Radar scan: extra signals and how to use them
 
-This replaces the earlier version of this file. The collector adds these optional keys to
+The "Viral Idea Radar scan" cloud task fetches this file from GitHub at the start of every run and follows
+it, so edits made here take effect on the next scan with nothing to paste. The task's own instructions hold only a
+short bootstrap line (see `CLOUD_SCAN_BOOTSTRAP.txt`). The collector adds these optional keys to
 `signals/latest.json`; existing keys are unchanged. If a key is missing or empty, ignore it and carry on.
 
 ```
+ADDENDUM VERSION: 2026-12-03-a
+Write this exact string into the runs doc for this scan as addendum_version, so the owner can see which
+version of these instructions actually ran.
+
+FRESHNESS OF signals/latest.json (generated_at):
+  - A file up to about 30 hours old is usable. topics, lifecycle, fit, risk_flags, competitor_outliers,
+    format_playbook and instagram_analysis all change slowly. Use them.
+  - The fast-moving lists (google_trends, google_trends_intl, hackernews) are only trustworthy for about 8 hours.
+    When they are older, use live web search for what is trending right now, and still use topics for context.
+  - Always say the file's age in the run's data_source (for example "collector file 5h old"). Never call a file
+    under 30 hours old "stale". If the file is older than 30 hours, say so and fall back to web search only.
+
 EXTRA SIGNALS (new in signals/latest.json; all optional)
 
 1. topics[]  <- START HERE. The collector has already merged the same subject across sources, so score
@@ -19,7 +33,8 @@ EXTRA SIGNALS (new in signals/latest.json; all optional)
    - lifecycle: emerging | rising | peaking | fading, with lifecycle_confidence (low until the topic has
      been seen on 3+ scans; topic_meta.history_depth_hours says how much history exists). window_hint is
      advice for that stage. Prefer rising and emerging; avoid fading unless the idea is evergreen. Treat
-     peaking as "needs a fresh angle". Don't over-trust low-confidence stages.
+     peaking as "needs a fresh angle". Don't over-trust low-confidence stages. Most topics appear only once
+     (typical lifetime is about 16 hours), so "emerging" is the usual state and carries little information.
    - signals{}: the raw numbers per source. evidence[]: the actual headlines/titles/links to cite.
    - risk_flags[]: nicotine, gambling, politics_war, death_tragedy, adult. A flag means "needs care", not
      "forbidden": either find a safe angle or mark the idea as risky and say why. Never hide a flag.
@@ -40,21 +55,22 @@ EXTRA SIGNALS (new in signals/latest.json; all optional)
    - views_note and caveat: the sample is small and likely biased toward winners. Use all of this to
      nudge scores up or down, never as a hard rule.
    - instagram.posts rows with source "manual" have only views/likes/comments (no shares, saves, reach,
-     watch time). Don't treat a missing shares/saves value as zero.
+     watch time). Don't treat a missing shares/saves value as zero. They are a snapshot from the date in
+     instagram.manual_scraped_at and may be many days old: say so when you lean on them.
 
 3. format_playbook: a short summary of what has worked (own winner hooks and flop hooks, traits that beat or
-   lag the median, best hashtags, and competitor outlier hooks when present). Use it for item 5 below.
+   lag the median, best hashtags, and competitor outlier hooks when present). Use it for the IDEA PACKAGE below.
 
 4. competitor_outliers: Shorts from similar YouTube channels (kuzamoves, yapmaps, wantedlvlgta, geospacez,
    darkexplain-yt and others; each row has platform and account) that beat their own channel's normal by 3x+
    (outlier_x), with hook, hashtags, views and link. accounts[] shows each channel's median views, so an outlier
    is relative to that channel, not absolute. traits_in_outliers counts caption traits among the outliers. Use
    them as proof that a format or topic works for other creators, and cite the link. Never copy a hook word for
-   word; borrow the structure. Strong pattern right now: size comparisons of game maps against real places
+   word; borrow the structure. Strong pattern: size comparisons of game maps against real places
    ("Fortnite maps fit in GTA 6", "Real Florida could fit GTA 6 1,000 times") and "what if" scenarios inside a
    famous game. Treat these as candidates to test, not as proven for this account.
 
-5. Other new lists: wikipedia[] (day-over-day spikes; growth_is_lower_bound true means the real spike is at
+5. Other lists: wikipedia[] (day-over-day spikes; growth_is_lower_bound true means the real spike is at
    least that big; skip obituaries), hackernews[] (tech-heavy; only for "how X works" ideas),
    google_trends_intl[] (trending in GB/CA/AU but not yet in the US: early-warning candidates).
    Rows in wikipedia and hackernews also carry new_since_last_run.
@@ -63,6 +79,8 @@ SCORING: score ideas as before, but start from topics[]. Add credit for source_c
 lifecycle, an open saturation label, and fit with format_playbook. Subtract for fading, crowded, or an
 unresolved risk flag. In every idea's evidence, cite what supports it (for example: "Trends US + Hacker
 News, rising", "Wikipedia 8x spike", "GB trending, not yet US", "3 Shorts above 10K in 48h = contested").
+Queue discipline: when 5 or more unmade ideas already target the same event or topic, do not add another one
+for it unless it clearly beats the best of them; say so in near_misses instead of saving a sixth.
 
 IDEA PACKAGE: for each of the top ideas (up to 5 per scan), write a ready-to-shoot package:
   - hooks: 3 variants of the first line (max ~12 words each), written in the style of own_winner_hooks and
@@ -76,7 +94,7 @@ IDEA PACKAGE: for each of the top ideas (up to 5 per scan), write a ready-to-sho
   - confidence: low | medium | high, honestly lower when the evidence is a single source, history is thin,
     or competition is unchecked.
 
-WHERE TO WRITE IT (the dashboard already renders these fields, so use them):
+WHERE TO WRITE IT (the dashboard renders these fields):
   ideas (one doc per idea; keep every existing field the same way as before):
     - title, hook (use your strongest hook variant), format, niche, scores, total as before.
     - script: the 5 beats as an array of strings.  caption: the caption with hashtags.  comment_bait: the CTA line.
@@ -86,15 +104,17 @@ WHERE TO WRITE IT (the dashboard already renders these fields, so use them):
     - fact_check: array of strings. Put each risk flag here as "Risk: <flag> - <how the idea handles it>", plus any
       factual claims to verify. The dashboard shows this as "Check before posting".
     - sources: [{title, url}] built from the topic's evidence links.
-    - NEW optional fields (the page ignores them for now, but keep them for later): hook_variants (array of the
-      3 hooks), confidence ("low|medium|high"), lifecycle, source_count, saturation (label or "unchecked").
+    - The dashboard now displays these optional fields as tags and a list, so always write them when you have
+      them: hook_variants (array of the 3 hooks), confidence ("low"|"medium"|"high"), lifecycle ("emerging" |
+      "rising" | "peaking" | "fading"), source_count (a number), saturation (the label, or "unchecked").
   trends (one doc per topic; upsert by topic name):
     - name = topic, niche, evidence = "<N> sources: <list>; <saturation>", url = best evidence link,
       last_seen = now (ISO).
     - heat = min(10, round(topic.heat)) (an integer 0-10).
-    - momentum = "rising" or "peaking" or "fading" from the lifecycle. Map "emerging" to "rising" and add the word
-      "new" to evidence.
+    - momentum = "rising" or "peaking" or "fading" from the lifecycle, or "emerging" as is. Add the word "new"
+      to evidence for an emerging topic.
   runs (the doc for this scan):
+    - addendum_version: the version string from the top of this file.
     - competitor_notes: for each competitor_outliers entry [{source: account, url, what: its hook, why: "Nx its
       account's median"}], or leave it as before when competitor_outliers is absent.
     - near_misses as before.
