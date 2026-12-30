@@ -1,183 +1,183 @@
 {
- "generated_at": "2026-12-30T14:05:52Z",
+ "generated_at": "2026-12-30T23:11:55Z",
  "reddit": [],
  "google_trends": [
   {
-   "query": "good morning america",
-   "approx_traffic": "200+",
-   "started": "Wed, 30 Dec 2026 05:50:00 -0800",
+   "query": "cfp schedule",
+   "approx_traffic": "2000+",
+   "started": "Wed, 30 Dec 2026 14:50:00 -0800",
    "news": [
     {
-     "title": "GMA star Janai Norman says network ‘humiliated’ her with suspension for ‘bringing baby to work’",
+     "title": "CFP quarters' big spreads, Heisman finalists and more. Here's how they play out",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50902331/playoff-quarterfinal-megapreview"
+    },
+    {
+     "title": "What to watch from the College Football Playoff quarterfinals",
+     "source": "CNN",
+     "url": "https://www.cnn.com/2026/12/30/sport/college-football-playoff-quarterfinals"
+    }
+   ],
+   "new_since_last_run": true
+  },
+  {
+   "query": "ric flair",
+   "approx_traffic": "500+",
+   "started": "Wed, 30 Dec 2026 14:50:00 -0800",
+   "news": [
+    {
+     "title": "Ric Flair Says He No Longer Works For AEW",
+     "source": "Fightful",
+     "url": "https://www.fightful.com/wrestling/ric-flair-says-he-no-longer-works-for-aew/"
+    },
+    {
+     "title": "Wrestling Icon Was Backstage At Latest WWE RAW/SmackDown Taping",
      "source": "NewsBreak: Local News & Alerts",
-     "url": "https://www.newsbreak.com/the-mirror-us-1900780/5097856725471-gma-star-janai-norman-says-network-humiliated-her-with-suspension-for-bringing-baby-to-work"
-    },
-    {
-     "title": "Janai Norman claims GMA ‘humiliated & punished’ her for bringing baby to work",
-     "source": "The Sun",
-     "url": "https://www.the-sun.com/tv/17503656/gma-janai-norman-book-punish-baby-work/"
+     "url": "https://www.newsbreak.com/ewrestlingnews-335779906/5096450598598-wrestling-icon-was-backstage-at-latest-wwe-raw-smackdown-taping"
     }
    ],
    "new_since_last_run": true
   },
   {
-   "query": "winter storm warning",
-   "approx_traffic": "5000+",
-   "started": "Wed, 30 Dec 2026 05:40:00 -0800",
+   "query": "nashville weather",
+   "approx_traffic": "200+",
+   "started": "Wed, 30 Dec 2026 14:50:00 -0800",
    "news": [
     {
-     "title": "NorCal storm live updates: Thousands lose power; Streets flood, Sierra snow piles up",
-     "source": "KCRA",
-     "url": "https://www.kcra.com/article/northern-california-storm-rain-wind-snow-december-2026/74803287"
+     "title": "More sunshine in the forecast!",
+     "source": "WKRN News 2",
+     "url": "https://www.wkrn.com/weather-headlines/tn-forecast/december-29-2026/"
     },
     {
-     "title": "California winter storm: chain controls, ski resort closures and flood watch",
+     "title": "First Alert Forecast: Sunny skies to end the year in Middle Tennessee",
+     "source": "WSMV",
+     "url": "https://www.wsmv.com/2026/12/30/first-alert-forecast-sunny-skies-end-year-middle-tennessee/"
+    }
+   ],
+   "new_since_last_run": true
+  },
+  {
+   "query": "barry cutler days of our lives",
+   "approx_traffic": "200+",
+   "started": "Wed, 30 Dec 2026 14:50:00 -0800",
+   "news": [
+    {
+     "title": "Barry Cutler, the Parrot Man on ‘Days of Our Lives,’ Dies at 79",
+     "source": "The Hollywood Reporter",
+     "url": "https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/"
+    },
+    {
+     "title": "‘Seinfeld’ & ‘Cheers’ Actor Barry Cutler Dies at 79",
      "source": "Yahoo",
-     "url": "https://www.yahoo.com/news/weather-news/articles/california-winter-storm-chain-controls-130148882.html"
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/seinfeld-cheers-actor-barry-cutler-200508551.html"
     }
    ],
    "new_since_last_run": true
   },
   {
-   "query": "secretary of state",
+   "query": "scarlett johansson new sci-fi film",
    "approx_traffic": "200+",
-   "started": "Wed, 30 Dec 2026 05:40:00 -0800",
+   "started": "Wed, 30 Dec 2026 14:40:00 -0800",
    "news": [
     {
-     "title": "Arizona Secretary of State Adrian Fontes taking second job at law firm",
-     "source": "AZ Family",
-     "url": "https://www.azfamily.com/2026/12/30/arizona-secretary-state-adrian-fontes-taking-second-job-law-firm/"
+     "title": "Scarlett Johansson's New Netflix Sci-Fi Action Hit Scores 32.4 Million Hours Viewed in Two Weeks",
+     "source": "MovieWeb",
+     "url": "https://movieweb.com/ray-gunn-scarlett-johansson-streaming-netflix-december-2026/"
     },
     {
-     "title": "Arizona elections chief Adrian Fontes takes side job at law firm",
-     "source": "ABC15 Arizona",
-     "url": "https://www.abc15.com/news/state/arizona-elections-chief-adrian-fontes-takes-side-job-at-law-firm"
+     "title": "‘Ray Gunn’ Hits Netflix Top Movies List in First Week",
+     "source": "Animation Magazine",
+     "url": "https://www.animationmagazine.net/2026/12/ray-gunn-hits-netflix-top-movies-list-in-first-week/"
     }
    ],
    "new_since_last_run": true
   },
   {
-   "query": "today show",
-   "approx_traffic": "200+",
-   "started": "Wed, 30 Dec 2026 05:40:00 -0800",
-   "news": [
-    {
-     "title": "Beloved NBC News star welcomes first child on Christmas Day",
-     "source": "Cleveland.com",
-     "url": "https://www.cleveland.com/entertainment/2026/12/beloved-nbc-news-star-welcomes-first-child-on-christmas-day.html"
-    },
-    {
-     "title": "‘Today’ Correspondent Emilie Ikeda Reveals She Welcomed Baby Girl with Husband Patrick McGuire on Christmas Day",
-     "source": "People.com",
-     "url": "https://people.com/today-correspondent-emilie-ikeda-welcomes-first-baby-with-husband-patrick-mcguire-12426812"
-    }
-   ],
-   "new_since_last_run": true
-  },
-  {
-   "query": "kelce swift first married christmas",
+   "query": "college football tonight",
    "approx_traffic": "500+",
-   "started": "Wed, 30 Dec 2026 05:30:00 -0800",
+   "started": "Wed, 30 Dec 2026 14:40:00 -0800",
    "news": [
     {
-     "title": "Travis Kelce Shares Touching Gifts He and Taylor Swift Received for Their First Christmas Married",
-     "source": "People.com",
-     "url": "https://people.com/travis-kelce-shares-touching-gifts-he-and-taylor-swift-received-for-their-first-christmas-married-12430200"
+     "title": "Every team's uniforms for the College Football Playoff quarterfinals",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50913767/college-football-playoff-quarterfinal-uniforms"
     },
     {
-     "title": "Taylor Swift and Travis Kelce's First Christmas as a Married Couple Comes With a Sweet Surprise",
-     "source": "Sports Illustrated",
-     "url": "https://www.si.com/onsi/athlete-lifestyle/taylor-swift-travis-kelce-first-christmas-married-couple-sweet-surprise"
+     "title": "2026-27 College Football Playoff Quarterfinals Uniform Preview",
+     "source": "SportsLogos.Net News",
+     "url": "https://news.sportslogos.net/2026/12/30/2026-27-college-football-playoff-quarterfinals-uniform-preview/college/"
     }
    ],
    "new_since_last_run": true
   },
   {
-   "query": "rob gronkowski",
+   "query": "ann lawani",
+   "approx_traffic": "200+",
+   "started": "Wed, 30 Dec 2026 14:40:00 -0800",
+   "news": [
+    {
+     "title": "Court Orders ICE to Release Beloved Nurse Held for More Than 3 Months",
+     "source": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/30/us/ann-lawani-ice-detention-release.html"
+    },
+    {
+     "title": "A California nurse in ICE detention sent a message to her students. You need to read it",
+     "source": "San Francisco Chronicle",
+     "url": "https://www.sfchronicle.com/opinion/openforum/article/ann-lawani-immigration-nursing-22592380.php"
+    }
+   ],
+   "new_since_last_run": true
+  },
+  {
+   "query": "prince george unexpected dance move",
+   "approx_traffic": "200+",
+   "started": "Wed, 30 Dec 2026 14:40:00 -0800",
+   "news": [
+    {
+     "title": "Prince William Makes Hilarious 7-Word Quip About Prince George’s Recent Growth Spurt",
+     "source": "InStyle",
+     "url": "https://www.instyle.com/prince-william-quip-prince-george-growth-spurt-12430846"
+    },
+    {
+     "title": "Prince George, 13, Busts Into Shuffle in Spontaneous Moment of Royal Christmas Walk",
+     "source": "People.com",
+     "url": "https://people.com/prince-george-13-shuffle-dance-spontaneous-moment-royal-christmas-walk-12431251"
+    }
+   ],
+   "new_since_last_run": true
+  },
+  {
+   "query": "dallas cowboys pickens media fine",
+   "approx_traffic": "200+",
+   "started": "Wed, 30 Dec 2026 14:40:00 -0800",
+   "news": [
+    {
+     "title": "Dallas Cowboys star fined $100,000 for not complying with NFL media policy",
+     "source": "Fort Worth Star-Telegram",
+     "url": "https://www.star-telegram.com/sports/nfl/dallas-cowboys/article318766433.html"
+    },
+    {
+     "title": "Cowboys WR Pickens fined $100K for violating NFL's media policy",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50922942/cowboys-wr-pickens-fined-100k-violating-nfl-media-policy"
+    }
+   ],
+   "new_since_last_run": true
+  },
+  {
+   "query": "aston villa vs liverpool f.c. standings",
    "approx_traffic": "5000+",
-   "started": "Wed, 30 Dec 2026 05:30:00 -0800",
+   "started": "Wed, 30 Dec 2026 14:30:00 -0800",
    "news": [
     {
-     "title": "Roethlisberger, Gronkowski, Adrian Peterson, Richard Sherman among HOF finalists",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50910655/roethlisberger-gronkowski-hall-fame-finalists"
+     "title": "Aston Villa v Liverpool: Premier League – live",
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates"
     },
     {
-     "title": "13 players advance to final stage for Pro Football Hall of Fame Class of 2027",
-     "source": "Pro Football Hall of Fame",
-     "url": "https://www.profootballhof.com/news/13-players-advance-to-final-stage-for-pro-football-hall-of-fame-class-of-2027"
-    }
-   ],
-   "new_since_last_run": true
-  },
-  {
-   "query": "rose bowl weather forecast",
-   "approx_traffic": "1000+",
-   "started": "Wed, 30 Dec 2026 05:30:00 -0800",
-   "news": [
-    {
-     "title": "Rose Bowl says it plans to play game as scheduled 'at this time' as rain pummels Los Angeles",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/college-football/breaking-news/article/rose-bowl-says-it-plans-to-play-game-as-scheduled-at-this-time-as-rain-pummels-los-angeles-050643916.html"
-    },
-    {
-     "title": "Rose Bowl weather update: Powerful storm threatens Texas-Wake Forest CFP game",
-     "source": "USA Today",
-     "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/28/rose-bowl-weather-forecast-texas-wake-forest/93401509007/"
-    }
-   ],
-   "new_since_last_run": true
-  },
-  {
-   "query": "mayweather vs floyd bangkok",
-   "approx_traffic": "100+",
-   "started": "Wed, 30 Dec 2026 05:30:00 -0800",
-   "news": [
-    {
-     "title": "Nevada bankruptcy judge denies motion by CSI Entertainment to lift stay on court cases",
-     "source": "ESPN",
-     "url": "https://www.espn.com/boxing/story/_/id/50870310/nevada-judge-denies-motion-csi-entertainment-lift-stay-court-cases"
-    },
-    {
-     "title": "Another Floyd Mayweather Jnr event in legal peril, company claims",
-     "source": "BoxingScene",
-     "url": "https://www.boxingscene.com/articles/another-floyd-mayweather-jnr-event-in-legal-peril-company-claims"
-    }
-   ],
-   "new_since_last_run": true
-  },
-  {
-   "query": "pro bowl 2027",
-   "approx_traffic": "1000+",
-   "started": "Wed, 30 Dec 2026 05:20:00 -0800",
-   "news": [
-    {
-     "title": "NFL Pro Bowl 2027: When is the game and how will voting work after NFL changed the event?",
-     "source": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nfl/article/nfl-pro-bowl-2027-when-is-the-game-and-how-will-voting-work-after-nfl-changed-the-event-203819354.html"
-    },
-    {
-     "title": "88 players, one roster: ‘NFL Pro Bowl Selection Show Powered by Verizon’ reveals the league's best Dec. 30 on ABC",
-     "source": "ESPN Press Room",
-     "url": "https://espnpressroom.com/press-release/88-players-one-roster-nfl-pro-bowl-selection-show-powered-by-verizon-reveals-the-leagues-best-dec-30-on-abc/"
-    }
-   ],
-   "new_since_last_run": true
-  },
-  {
-   "query": "gma",
-   "approx_traffic": "500+",
-   "started": "Wed, 30 Dec 2026 05:20:00 -0800",
-   "news": [
-    {
-     "title": "Kids exchange 'boga' for gifts in cop holiday campaign",
-     "source": "GMA Network",
-     "url": "https://www.gmanetwork.com/news/topstories/nation/1014163/kids-exchange-boga-for-gifts-in-cop-holiday-campaign/story/"
-    },
-    {
-     "title": "Pagbilao police warn against ‘boga’ use ahead New Year",
-     "source": "Daily Tribune",
-     "url": "https://tribune.net.ph/2026/12/27/pagbilao-police-warn-against-boga-use-ahead-new-year"
+     "title": "Team news: Confirmed Liverpool line-up v Aston Villa",
+     "source": "Liverpool FC",
+     "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa"
     }
    ],
    "new_since_last_run": true
@@ -186,26 +186,14 @@
  "youtube": {
   "popular": [
    {
-    "id": "ImIO2cTlosY",
-    "title": "THE LAST ELEVATOR – JAPANESE HORROR GAME 👻",
-    "channel": "THAM Gamer",
-    "published": "2026-12-30T10:38:28Z",
-    "views": 18713672,
-    "likes": 13798,
-    "comments": 8,
-    "views_per_hour": 5413617,
-    "url": "https://www.youtube.com/watch?v=ImIO2cTlosY",
-    "category": 20
-   },
-   {
     "id": "8Vv3lgdn3eY",
     "title": "Big sis clearly doesn’t get it 🥀🫩",
     "channel": "ᴄᴀᴘ...ʜᴏᴏᴅ",
     "published": "2026-12-29T23:00:20Z",
-    "views": 9928290,
-    "likes": 111843,
-    "comments": 1298,
-    "views_per_hour": 657837,
+    "views": 20587623,
+    "likes": 245243,
+    "comments": 2605,
+    "views_per_hour": 850969,
     "url": "https://www.youtube.com/watch?v=8Vv3lgdn3eY",
     "category": 24
    },
@@ -214,10 +202,10 @@
     "title": "Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4",
     "channel": "DAN KUNAMA",
     "published": "2026-12-28T00:57:38Z",
-    "views": 36088606,
-    "likes": 480075,
-    "comments": 2671,
-    "views_per_hour": 590288,
+    "views": 39197835,
+    "likes": 528896,
+    "comments": 2933,
+    "views_per_hour": 558070,
     "url": "https://www.youtube.com/watch?v=Nj-mz7AwAWc",
     "category": 24
    },
@@ -226,10 +214,10 @@
     "title": "Speed GAVE UP on it but He DIDN'T❤️‍🩹❤️‍🩹",
     "channel": "SpeedShor7s",
     "published": "2026-12-27T15:49:58Z",
-    "views": 32573078,
-    "likes": 841551,
-    "comments": 1832,
-    "views_per_hour": 463574,
+    "views": 34590362,
+    "likes": 892883,
+    "comments": 1935,
+    "views_per_hour": 435834,
     "url": "https://www.youtube.com/watch?v=ym6xk7hh5cc",
     "category": 24
    },
@@ -238,10 +226,22 @@
     "title": "Certified 100% SURVIVAL rate ✌️",
     "channel": "ViralZone ",
     "published": "2026-12-29T16:00:04Z",
-    "views": 8612413,
-    "likes": 110913,
-    "comments": 3961,
-    "views_per_hour": 389759,
+    "views": 11292047,
+    "likes": 138153,
+    "comments": 4876,
+    "views_per_hour": 361953,
+    "url": "https://www.youtube.com/watch?v=_HOTR-B6E0A",
+    "category": 24
+   },
+   {
+    "id": "_HOTR-B6E0A",
+    "title": "Certified 100% SURVIVAL rate ✌️",
+    "channel": "ViralZone ",
+    "published": "2026-12-29T16:00:04Z",
+    "views": 11292047,
+    "likes": 138153,
+    "comments": 4876,
+    "views_per_hour": 361953,
     "url": "https://www.youtube.com/watch?v=_HOTR-B6E0A",
     "category": 23
    },
@@ -250,10 +250,10 @@
     "title": "Holy Comeback 🥶🥶",
     "channel": "Speededitshorts",
     "published": "2026-12-25T17:17:58Z",
-    "views": 44591445,
-    "likes": 1244728,
-    "comments": 4115,
-    "views_per_hour": 381781,
+    "views": 44850850,
+    "likes": 1251922,
+    "comments": 4134,
+    "views_per_hour": 356244,
     "url": "https://www.youtube.com/watch?v=TAgZn_zQCq0",
     "category": 24
    },
@@ -262,10 +262,10 @@
     "title": "Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking",
     "channel": "FROM ZERO REBORN",
     "published": "2026-12-25T16:52:43Z",
-    "views": 43365965,
-    "likes": 1599627,
-    "comments": 29850,
-    "views_per_hour": 369956,
+    "views": 43600809,
+    "likes": 1611120,
+    "comments": 29963,
+    "views_per_hour": 345161,
     "url": "https://www.youtube.com/watch?v=8i94ua2oGpw",
     "category": 24
    },
@@ -274,22 +274,34 @@
     "title": "Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking",
     "channel": "FROM ZERO REBORN",
     "published": "2026-12-25T16:52:43Z",
-    "views": 43365965,
-    "likes": 1599627,
-    "comments": 29850,
-    "views_per_hour": 369956,
+    "views": 43600809,
+    "likes": 1611120,
+    "comments": 29963,
+    "views_per_hour": 345161,
     "url": "https://www.youtube.com/watch?v=8i94ua2oGpw",
     "category": 23
+   },
+   {
+    "id": "KvepFJKhl9s",
+    "title": "she just exposed where she's from💀",
+    "channel": "Qorvyn",
+    "published": "2026-12-25T18:31:56Z",
+    "views": 42700157,
+    "likes": 590650,
+    "comments": 3784,
+    "views_per_hour": 342515,
+    "url": "https://www.youtube.com/watch?v=KvepFJKhl9s",
+    "category": 24
    },
    {
     "id": "QgsI7j4iLMs",
     "title": "My mom made it🥺 #mom #sweater #animation",
     "channel": "Denys Reach",
     "published": "2026-12-25T10:54:12Z",
-    "views": 43497590,
-    "likes": 268637,
-    "comments": 523,
-    "views_per_hour": 353080,
+    "views": 44282598,
+    "likes": 273363,
+    "comments": 524,
+    "views_per_hour": 334725,
     "url": "https://www.youtube.com/watch?v=QgsI7j4iLMs",
     "category": 23
    },
@@ -298,10 +310,10 @@
     "title": "Patrick Jane 3650 IQ 💀 | the Mentalist #thementalist #patrickjane",
     "channel": "Yuwaedit",
     "published": "2026-12-23T10:47:40Z",
-    "views": 58514572,
-    "likes": 1039476,
-    "comments": 3341,
-    "views_per_hour": 341584,
+    "views": 58936740,
+    "likes": 1045189,
+    "comments": 3363,
+    "views_per_hour": 326693,
     "url": "https://www.youtube.com/watch?v=-lGMGp4dTs8",
     "category": 24
    },
@@ -310,35 +322,47 @@
     "title": "Patrick Jane 3650 IQ 💀 | the Mentalist #thementalist #patrickjane",
     "channel": "Yuwaedit",
     "published": "2026-12-23T10:47:40Z",
-    "views": 58514572,
-    "likes": 1039476,
-    "comments": 3341,
-    "views_per_hour": 341584,
+    "views": 58936740,
+    "likes": 1045189,
+    "comments": 3363,
+    "views_per_hour": 326693,
     "url": "https://www.youtube.com/watch?v=-lGMGp4dTs8",
     "category": 23
-   },
-   {
-    "id": "KvepFJKhl9s",
-    "title": "she just exposed where she's from💀",
-    "channel": "Qorvyn",
-    "published": "2026-12-25T18:31:56Z",
-    "views": 38661251,
-    "likes": 533218,
-    "comments": 3397,
-    "views_per_hour": 334539,
-    "url": "https://www.youtube.com/watch?v=KvepFJKhl9s",
-    "category": 24
    },
    {
     "id": "ZWrXTVn_50c",
     "title": "\"Julia, Get Up and Hit Her!\" Intense Women's MMA Moment",
     "channel": "Scrap and Roll MMA",
     "published": "2026-12-27T11:01:26Z",
-    "views": 24541786,
-    "likes": 196298,
-    "comments": 11748,
-    "views_per_hour": 326901,
+    "views": 24633055,
+    "likes": 197576,
+    "comments": 11782,
+    "views_per_hour": 292642,
     "url": "https://www.youtube.com/watch?v=ZWrXTVn_50c",
+    "category": 24
+   },
+   {
+    "id": "J5AHmZjl1xk",
+    "title": "I do NOT believe a WORD this mf says 🫩",
+    "channel": "Patrack",
+    "published": "2026-12-29T17:00:11Z",
+    "views": 8812340,
+    "likes": 353489,
+    "comments": 1980,
+    "views_per_hour": 291841,
+    "url": "https://www.youtube.com/watch?v=J5AHmZjl1xk",
+    "category": 23
+   },
+   {
+    "id": "-yMvNmFETyw",
+    "title": "Clint Eastwood’s reaction when they told him what they call themselves 😂",
+    "channel": "Baste Records",
+    "published": "2026-12-29T15:52:35Z",
+    "views": 6925752,
+    "likes": 121517,
+    "comments": 1066,
+    "views_per_hour": 221112,
+    "url": "https://www.youtube.com/watch?v=-yMvNmFETyw",
     "category": 24
    },
    {
@@ -346,10 +370,10 @@
     "title": "Did You Notice This Detail About Snape",
     "channel": "Cine Trivia Lab",
     "published": "2026-12-29T02:04:54Z",
-    "views": 8762798,
-    "likes": 321734,
-    "comments": 4110,
-    "views_per_hour": 243301,
+    "views": 9787111,
+    "likes": 351490,
+    "comments": 4481,
+    "views_per_hour": 216927,
     "url": "https://www.youtube.com/watch?v=9hh_5WUzI50",
     "category": 24
    },
@@ -358,10 +382,10 @@
     "title": "He wasn't even acting 😭✌️",
     "channel": "Smirk",
     "published": "2026-12-27T03:30:04Z",
-    "views": 19370896,
-    "likes": 664695,
-    "comments": 2883,
-    "views_per_hour": 234524,
+    "views": 19810332,
+    "likes": 685112,
+    "comments": 2945,
+    "views_per_hour": 216040,
     "url": "https://www.youtube.com/watch?v=w5BknWS5JgQ",
     "category": 24
    },
@@ -370,10 +394,10 @@
     "title": "He wasn't even acting 😭✌️",
     "channel": "Smirk",
     "published": "2026-12-27T03:30:04Z",
-    "views": 19370896,
-    "likes": 664695,
-    "comments": 2883,
-    "views_per_hour": 234524,
+    "views": 19810332,
+    "likes": 685112,
+    "comments": 2945,
+    "views_per_hour": 216040,
     "url": "https://www.youtube.com/watch?v=w5BknWS5JgQ",
     "category": 23
    },
@@ -382,10 +406,10 @@
     "title": "Bro was lowkey MOVING👀💨",
     "channel": "House of Highlights",
     "published": "2026-12-29T15:00:33Z",
-    "views": 5040237,
-    "likes": 74709,
-    "comments": 1791,
-    "views_per_hour": 218299,
+    "views": 6892092,
+    "likes": 90540,
+    "comments": 2088,
+    "views_per_hour": 214110,
     "url": "https://www.youtube.com/watch?v=xJ2zfIUaWYs",
     "category": 23
    },
@@ -394,34 +418,34 @@
     "title": "Ranking Basketball Student Section Moments 😮",
     "channel": "BuzzerBeaters",
     "published": "2026-12-23T01:57:34Z",
-    "views": 36390071,
-    "likes": 618560,
-    "comments": 864,
-    "views_per_hour": 202012,
+    "views": 37105827,
+    "likes": 628278,
+    "comments": 877,
+    "views_per_hour": 196079,
     "url": "https://www.youtube.com/watch?v=u77nvgCxMfQ",
     "category": 17
    },
    {
-    "id": "0kLlR3F3eCA",
-    "title": "😂😂😂😂😂😂",
-    "channel": "Christian \"Mister\" McCartney",
-    "published": "2026-12-22T23:06:40Z",
-    "views": 35903183,
-    "likes": 400823,
-    "comments": 3209,
-    "views_per_hour": 196206,
-    "url": "https://www.youtube.com/watch?v=0kLlR3F3eCA",
-    "category": 23
+    "id": "nTwh4gywPZU",
+    "title": "Lacy Couldn't Stop Laughing At His Brother's Gingerbread House 😭🍪",
+    "channel": "core_fx",
+    "published": "2026-12-28T16:04:56Z",
+    "views": 10698151,
+    "likes": 191195,
+    "comments": 959,
+    "views_per_hour": 194101,
+    "url": "https://www.youtube.com/watch?v=nTwh4gywPZU",
+    "category": 24
    },
    {
     "id": "em-ZTdyzPj4",
     "title": "LaMelo is TOO FUNNY😂🔥",
     "channel": "House of Highlights",
     "published": "2026-12-29T15:29:10Z",
-    "views": 4372258,
-    "likes": 60382,
-    "comments": 566,
-    "views_per_hour": 193362,
+    "views": 5636658,
+    "likes": 70631,
+    "comments": 681,
+    "views_per_hour": 177742,
     "url": "https://www.youtube.com/watch?v=em-ZTdyzPj4",
     "category": 17
    },
@@ -430,34 +454,34 @@
     "title": "Ain’t no way 😂 @Sachi 🌸",
     "channel": "Laro Benz Fans",
     "published": "2026-12-28T04:05:32Z",
-    "views": 10569358,
-    "likes": 193380,
-    "comments": 1459,
-    "views_per_hour": 182213,
+    "views": 10985036,
+    "likes": 198861,
+    "comments": 1517,
+    "views_per_hour": 163696,
     "url": "https://www.youtube.com/watch?v=yB6jOzm5Dtw",
     "category": 23
    },
    {
-    "id": "xq6eV70owBQ",
-    "title": "Clint Eastwood beats up two gang members in hilarious restaurant scene",
-    "channel": "Baste Records",
-    "published": "2026-12-27T13:00:10Z",
-    "views": 12023877,
-    "likes": 134077,
-    "comments": 1694,
-    "views_per_hour": 164496,
-    "url": "https://www.youtube.com/watch?v=xq6eV70owBQ",
-    "category": 24
+    "id": "LK_J2OyGP-Q",
+    "title": "Scary moment for LeBron James tonight",
+    "channel": "Mike Daddino",
+    "published": "2026-12-30T04:24:41Z",
+    "views": 2944836,
+    "likes": 82774,
+    "comments": 19458,
+    "views_per_hour": 156746,
+    "url": "https://www.youtube.com/watch?v=LK_J2OyGP-Q",
+    "category": 17
    },
    {
     "id": "xq6eV70owBQ",
     "title": "Clint Eastwood beats up two gang members in hilarious restaurant scene",
     "channel": "Baste Records",
     "published": "2026-12-27T13:00:10Z",
-    "views": 12023877,
-    "likes": 134077,
-    "comments": 1694,
-    "views_per_hour": 164496,
+    "views": 12754724,
+    "likes": 141953,
+    "comments": 1789,
+    "views_per_hour": 155175,
     "url": "https://www.youtube.com/watch?v=xq6eV70owBQ",
     "category": 23
    },
@@ -466,23 +490,23 @@
     "title": "We Wrapped Grandma's Own Stuff as Christmas Gifts 😭🎁",
     "channel": "Mae Bloom",
     "published": "2026-12-23T17:40:07Z",
-    "views": 25704671,
-    "likes": 278546,
-    "comments": 1824,
-    "views_per_hour": 156327,
+    "views": 25754344,
+    "likes": 279038,
+    "comments": 1828,
+    "views_per_hour": 148414,
     "url": "https://www.youtube.com/watch?v=hhsQczOyZPY",
-    "category": 24
+    "category": 23
    },
    {
-    "id": "hhsQczOyZPY",
-    "title": "We Wrapped Grandma's Own Stuff as Christmas Gifts 😭🎁",
-    "channel": "Mae Bloom",
-    "published": "2026-12-23T17:40:07Z",
-    "views": 25704671,
-    "likes": 278546,
-    "comments": 1824,
-    "views_per_hour": 156327,
-    "url": "https://www.youtube.com/watch?v=hhsQczOyZPY",
+    "id": "emD6wY62DzE",
+    "title": "When Helping Means More Than Getting What You Want 👇",
+    "channel": "mdscae",
+    "published": "2026-12-24T21:51:53Z",
+    "views": 21550543,
+    "likes": 445779,
+    "comments": 2169,
+    "views_per_hour": 148283,
+    "url": "https://www.youtube.com/watch?v=emD6wY62DzE",
     "category": 23
    },
    {
@@ -490,143 +514,95 @@
     "title": "This Tribute To Clint Eastwood Is AMAZING…",
     "channel": "Trish Regan",
     "published": "2026-12-27T17:30:14Z",
-    "views": 10616549,
-    "likes": 446855,
-    "comments": 16302,
-    "views_per_hour": 154774,
+    "views": 11214522,
+    "likes": 471909,
+    "comments": 17084,
+    "views_per_hour": 144341,
     "url": "https://www.youtube.com/watch?v=V3b94SgV7hw",
     "category": 24
    },
    {
-    "id": "emD6wY62DzE",
-    "title": "When Helping Means More Than Getting What You Want 👇",
-    "channel": "mdscae",
-    "published": "2026-12-24T21:51:53Z",
-    "views": 20324208,
-    "likes": 422912,
-    "comments": 2083,
-    "views_per_hour": 149187,
-    "url": "https://www.youtube.com/watch?v=emD6wY62DzE",
-    "category": 23
-   },
-   {
     "id": "6dNLlHr0X28",
     "title": "Gangsters Came For Cliff Booth😎🍸 | The Further Mis-Adventures Of Cliff Booth | #christmas #shorts",
     "channel": "Billy Cinema",
     "published": "2026-12-25T08:07:41Z",
-    "views": 17889689,
+    "views": 18163611,
     "likes": 0,
-    "comments": 2107,
-    "views_per_hour": 142016,
-    "url": "https://www.youtube.com/watch?v=6dNLlHr0X28",
-    "category": 24
-   },
-   {
-    "id": "6dNLlHr0X28",
-    "title": "Gangsters Came For Cliff Booth😎🍸 | The Further Mis-Adventures Of Cliff Booth | #christmas #shorts",
-    "channel": "Billy Cinema",
-    "published": "2026-12-25T08:07:41Z",
-    "views": 17889689,
-    "likes": 0,
-    "comments": 2107,
-    "views_per_hour": 142016,
+    "comments": 2130,
+    "views_per_hour": 134475,
     "url": "https://www.youtube.com/watch?v=6dNLlHr0X28",
     "category": 23
    },
    {
-    "id": "KZwo4jy63u8",
-    "title": "Lil bro always bringing it to a whole notha level 😂",
-    "channel": "TP",
-    "published": "2026-12-26T23:47:24Z",
-    "views": 10682163,
-    "likes": 276407,
-    "comments": 7003,
-    "views_per_hour": 123768,
-    "url": "https://www.youtube.com/watch?v=KZwo4jy63u8",
+    "id": "s7z7_Fmz31Y",
+    "title": "Elon musk on Aquatic Cars 🤯",
+    "channel": "Desi Motivation",
+    "published": "2026-12-28T10:50:05Z",
+    "views": 6317533,
+    "likes": 163405,
+    "comments": 3086,
+    "views_per_hour": 104657,
+    "url": "https://www.youtube.com/watch?v=s7z7_Fmz31Y",
     "category": 23
-   },
-   {
-    "id": "xTwJkAiGWtg",
-    "title": "Breaking the Backboard 😱🔥",
-    "channel": "GD's Highlights",
-    "published": "2026-12-24T20:02:23Z",
-    "views": 17020240,
-    "likes": 277545,
-    "comments": 3074,
-    "views_per_hour": 123283,
-    "url": "https://www.youtube.com/watch?v=xTwJkAiGWtg",
-    "category": 17
-   },
-   {
-    "id": "MyAnwE4hgCg",
-    "title": "THINKING SPACE II 95%x2 (29-100x5, 46-100x16) 🔴 23 END ATTEMPTS",
-    "channel": "Doggie",
-    "published": "2026-12-30T07:35:28Z",
-    "views": 713386,
-    "likes": 9106,
-    "comments": 303,
-    "views_per_hour": 109637,
-    "url": "https://www.youtube.com/watch?v=MyAnwE4hgCg",
-    "category": 20
    },
    {
     "id": "ixtB_OpKscg",
     "title": "The Only Thing He Wanted For Christmas",
     "channel": "Short Comment",
     "published": "2026-12-26T22:45:48Z",
-    "views": 9512353,
-    "likes": 413257,
-    "comments": 10848,
-    "views_per_hour": 108919,
+    "views": 9952190,
+    "likes": 429653,
+    "comments": 11316,
+    "views_per_hour": 103201,
     "url": "https://www.youtube.com/watch?v=ixtB_OpKscg",
     "category": 24
-   },
-   {
-    "id": "xSXKJ6SoPDw",
-    "title": "Gobert almost had it 😭 #shorts",
-    "channel": "Fingeroll",
-    "published": "2026-12-29T14:37:56Z",
-    "views": 2523730,
-    "likes": 55991,
-    "comments": 327,
-    "views_per_hour": 107550,
-    "url": "https://www.youtube.com/watch?v=xSXKJ6SoPDw",
-    "category": 17
-   },
-   {
-    "id": "58N3KkWBhjQ",
-    "title": "🔴LIVE | NEW Tarkov Season | Questing For NEW Boss | John | I've Got Flu | Half Stream | #BUNGULATE",
-    "channel": "TheBurntPeanut",
-    "published": "2026-12-30T04:52:18Z",
-    "views": 951942,
-    "likes": 10101,
-    "comments": 102,
-    "views_per_hour": 103178,
-    "url": "https://www.youtube.com/watch?v=58N3KkWBhjQ",
-    "category": 20
    },
    {
     "id": "FGqMBDw2YOs",
     "title": "THESE HIGH SCHOOL BASKETBALL CALLS ARE CRAZY! 😳🏀 #HighSchoolBasketball #basketball",
     "channel": "Jade Roulhac",
     "published": "2026-12-21T10:21:25Z",
-    "views": 21991294,
-    "likes": 264106,
-    "comments": 26903,
-    "views_per_hour": 100078,
+    "views": 22062662,
+    "likes": 264634,
+    "comments": 26953,
+    "views_per_hour": 96410,
     "url": "https://www.youtube.com/watch?v=FGqMBDw2YOs",
     "category": 17
    },
    {
-    "id": "e9E9Hexsg3k",
-    "title": "The vibes are high in Minnesota...😂🔥",
-    "channel": "Leandrobarbosafan1",
-    "published": "2026-12-29T11:28:31Z",
-    "views": 2622014,
-    "likes": 68381,
-    "comments": 817,
-    "views_per_hour": 98488,
-    "url": "https://www.youtube.com/watch?v=e9E9Hexsg3k",
+    "id": "5CZbLxAPRO8",
+    "title": "MAGNUS CARLSEN WINS THE WORLD CHESS CHAMPIONSHIP!!!!!!!",
+    "channel": "GothamChess",
+    "published": "2026-12-30T19:17:14Z",
+    "views": 373538,
+    "likes": 12260,
+    "comments": 1723,
+    "views_per_hour": 95498,
+    "url": "https://www.youtube.com/watch?v=5CZbLxAPRO8",
+    "category": 20
+   },
+   {
+    "id": "pg8hbIWZ2vE",
+    "title": "He Couldn't Even Show His Country's FLAG... 😱😔",
+    "channel": "Blaze",
+    "published": "2026-12-27T15:04:44Z",
+    "views": 7143800,
+    "likes": 157251,
+    "comments": 1653,
+    "views_per_hour": 89164,
+    "url": "https://www.youtube.com/watch?v=pg8hbIWZ2vE",
+    "category": 17
+   },
+   {
+    "id": "8r0JviBnCGk",
+    "title": "Ranking The Best American Football Moments!🤯😱 #usa",
+    "channel": "RankVaults",
+    "published": "2026-12-27T16:00:10Z",
+    "views": 6890139,
+    "likes": 195018,
+    "comments": 834,
+    "views_per_hour": 87001,
+    "url": "https://www.youtube.com/watch?v=8r0JviBnCGk",
     "category": 17
    },
    {
@@ -634,108 +610,108 @@
     "title": "Wolves hold hands at FT lines had Warriors shook 😭",
     "channel": "Bleacher Report",
     "published": "2026-12-28T21:50:41Z",
-    "views": 3835022,
-    "likes": 37923,
-    "comments": 1006,
-    "views_per_hour": 95273,
+    "views": 4285011,
+    "likes": 41654,
+    "comments": 1085,
+    "views_per_hour": 86822,
     "url": "https://www.youtube.com/watch?v=GjqFHatj3m4",
     "category": 17
    },
    {
-    "id": "pg8hbIWZ2vE",
-    "title": "He Couldn't Even Show His Country's FLAG... 😱😔",
-    "channel": "Blaze",
-    "published": "2026-12-27T15:04:44Z",
-    "views": 6741119,
-    "likes": 145761,
-    "comments": 1527,
-    "views_per_hour": 94920,
-    "url": "https://www.youtube.com/watch?v=pg8hbIWZ2vE",
+    "id": "e9E9Hexsg3k",
+    "title": "The vibes are high in Minnesota...😂🔥",
+    "channel": "Leandrobarbosafan1",
+    "published": "2026-12-29T11:28:31Z",
+    "views": 3001043,
+    "likes": 78222,
+    "comments": 892,
+    "views_per_hour": 84008,
+    "url": "https://www.youtube.com/watch?v=e9E9Hexsg3k",
     "category": 17
    },
    {
-    "id": "vru1jO4CM70",
-    "title": "I GOT MY 700 ELO BACK",
-    "channel": "Jynxzi",
-    "published": "2026-12-30T01:29:49Z",
-    "views": 1183566,
-    "likes": 11477,
-    "comments": 198,
-    "views_per_hour": 93927,
-    "url": "https://www.youtube.com/watch?v=vru1jO4CM70",
+    "id": "epa5M8EGsLM",
+    "title": "Why Clint Eastwood Treated Actors Like Horses  #clinteastwood  #tomhanks",
+    "channel": "Behind the Fame",
+    "published": "2026-12-26T18:35:34Z",
+    "views": 8336964,
+    "likes": 262880,
+    "comments": 1114,
+    "views_per_hour": 82868,
+    "url": "https://www.youtube.com/watch?v=epa5M8EGsLM",
+    "category": 23
+   },
+   {
+    "id": "3tKRSvM6umw",
+    "title": "Heckler Calls Me A Liar. #standup #comedy #heckler #dad #antarctica",
+    "channel": "Drew Lynch",
+    "published": "2026-12-28T20:09:17Z",
+    "views": 3823483,
+    "likes": 244832,
+    "comments": 3809,
+    "views_per_hour": 74906,
+    "url": "https://www.youtube.com/watch?v=3tKRSvM6umw",
+    "category": 23
+   },
+   {
+    "id": "3lPEgxAvWO4",
+    "title": "The creator of Gears of War just called me out..",
+    "channel": "Asmongold TV  ",
+    "published": "2026-12-30T16:00:20Z",
+    "views": 533441,
+    "likes": 32027,
+    "comments": 1761,
+    "views_per_hour": 74160,
+    "url": "https://www.youtube.com/watch?v=3lPEgxAvWO4",
     "category": 20
    }
   ],
   "shorts": [
    {
-    "id": "fgyq-Y2UHxw",
-    "title": "My Enemy Has Really No Brain Sheru Bhai Bitcoin 😨😂Funny Real Life Gameplay  #fortnite",
-    "channel": "GameOutside",
-    "published": "2026-12-29T14:37:58Z",
-    "views": 7345370,
-    "likes": 111944,
-    "comments": 52,
-    "views_per_hour": 313034,
-    "url": "https://www.youtube.com/watch?v=fgyq-Y2UHxw",
-    "keyword": "fortnite"
+    "id": "QbaLtYXzlRY",
+    "title": "GTA 6 Choose the Correct! 💙 Jason Duval vs 🖤 Lucia Caminos | GTA VI #shorts #gta6",
+    "channel": "ZynTalk",
+    "published": "2026-12-30T10:05:03Z",
+    "views": 6037016,
+    "likes": 0,
+    "comments": 4096,
+    "views_per_hour": 460330,
+    "url": "https://www.youtube.com/watch?v=QbaLtYXzlRY",
+    "keyword": "GTA 6"
    },
    {
-    "id": "FUxNtVUpxrY",
-    "title": "Boom Clap Trend  😱 | VICE CITY |GTA 6 GAMEPLAY#shorts #viral",
-    "channel": "KR FAMILY MAGIC ",
-    "published": "2026-12-28T19:19:21Z",
-    "views": 11415486,
-    "likes": 0,
-    "comments": 86,
-    "views_per_hour": 266870,
-    "url": "https://www.youtube.com/watch?v=FUxNtVUpxrY",
-    "keyword": "GTA 6"
+    "id": "aCLpPE4yUo4",
+    "title": "Full Body VR Fortnite",
+    "channel": "SenseiTenacity",
+    "published": "2026-12-30T18:58:33Z",
+    "views": 1417671,
+    "likes": 2166,
+    "comments": 0,
+    "views_per_hour": 335713,
+    "url": "https://www.youtube.com/watch?v=aCLpPE4yUo4",
+    "keyword": "fortnite"
    },
    {
     "id": "djEg6Bgd4gg",
     "title": "Boom Club Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral #relatable #bts",
     "channel": "Kaishorts",
     "published": "2026-12-29T06:53:26Z",
-    "views": 8169290,
+    "views": 9759904,
     "likes": 0,
-    "comments": 161,
-    "views_per_hour": 261775,
+    "comments": 189,
+    "views_per_hour": 242132,
     "url": "https://www.youtube.com/watch?v=djEg6Bgd4gg",
     "keyword": "GTA 6"
-   },
-   {
-    "id": "3G8ASCgxsRo",
-    "title": "Beer is All You Need to Rob a Store in GTA 6 #5",
-    "channel": "Kai Inc",
-    "published": "2026-12-28T14:30:15Z",
-    "views": 10626911,
-    "likes": 319406,
-    "comments": 2595,
-    "views_per_hour": 223284,
-    "url": "https://www.youtube.com/watch?v=3G8ASCgxsRo",
-    "keyword": "GTA 6"
-   },
-   {
-    "id": "8STtikCkZZQ",
-    "title": "What If You Shrunk SCP 096?",
-    "channel": "Claude Knows My API Key",
-    "published": "2026-12-28T17:20:47Z",
-    "views": 6819878,
-    "likes": 133436,
-    "comments": 775,
-    "views_per_hour": 152394,
-    "url": "https://www.youtube.com/watch?v=8STtikCkZZQ",
-    "keyword": "what if"
    },
    {
     "id": "RMHxCDwqzM4",
     "title": "Reklam: Custom Gun Pillars - My Son's First Fortnite Map",
     "channel": "Jonesy Story",
     "published": "2026-12-29T17:44:29Z",
-    "views": 3096966,
-    "likes": 52218,
-    "comments": 411,
-    "views_per_hour": 152136,
+    "views": 3838037,
+    "likes": 60109,
+    "comments": 475,
+    "views_per_hour": 130291,
     "url": "https://www.youtube.com/watch?v=RMHxCDwqzM4",
     "keyword": "fortnite"
    },
@@ -744,59 +720,95 @@
     "title": "Cuando Pides GTA 6 de Regalo de NAVIDAD🎁❌#comedia",
     "channel": "YERRIKILLERXD",
     "published": "2026-12-29T17:33:18Z",
-    "views": 2624766,
-    "likes": 14262,
-    "comments": 159,
-    "views_per_hour": 127770,
+    "views": 3279882,
+    "likes": 16847,
+    "comments": 184,
+    "views_per_hour": 110643,
     "url": "https://www.youtube.com/watch?v=ie6d79LwhvA",
     "keyword": "GTA 6"
-   },
-   {
-    "id": "6oz44lbmdJY",
-    "title": "Stuck In The Vending Machine",
-    "channel": "Fortimated",
-    "published": "2026-12-29T13:23:43Z",
-    "views": 2860868,
-    "likes": 48699,
-    "comments": 200,
-    "views_per_hour": 115812,
-    "url": "https://www.youtube.com/watch?v=6oz44lbmdJY",
-    "keyword": "fortnite"
    },
    {
     "id": "web4UW70A8k",
     "title": "What If You Never Stopped Upgrading a Skateboard ?",
     "channel": "Chnowa-Studio",
     "published": "2026-12-29T01:09:52Z",
-    "views": 4002341,
-    "likes": 29682,
-    "comments": 312,
-    "views_per_hour": 108366,
+    "views": 4556531,
+    "likes": 33260,
+    "comments": 337,
+    "views_per_hour": 98981,
     "url": "https://www.youtube.com/watch?v=web4UW70A8k",
     "keyword": "what if"
    },
    {
-    "id": "2rRq1nHAjz4",
-    "title": "Can he save the Bugatti?! 😭🏎️ Wait till the end…#Fortnite #FortniteMemes #Comedy #FYP",
-    "channel": "Fortnite Memes",
-    "published": "2026-12-28T16:49:36Z",
-    "views": 4623446,
-    "likes": 57752,
-    "comments": 598,
-    "views_per_hour": 102128,
-    "url": "https://www.youtube.com/watch?v=2rRq1nHAjz4",
+    "id": "6oz44lbmdJY",
+    "title": "Stuck In The Vending Machine",
+    "channel": "Fortimated",
+    "published": "2026-12-29T13:23:43Z",
+    "views": 3146460,
+    "likes": 52484,
+    "comments": 207,
+    "views_per_hour": 93081,
+    "url": "https://www.youtube.com/watch?v=6oz44lbmdJY",
     "keyword": "fortnite"
    },
    {
-    "id": "f6mRIwBAkkQ",
-    "title": "Grand Theft Auto VI- GTA 6 Jason & Lucia Paper puzzle ✨️#art",
-    "channel": "Making Art",
-    "published": "2026-12-28T20:00:08Z",
-    "views": 4104937,
-    "likes": 17679,
-    "comments": 20,
-    "views_per_hour": 97514,
-    "url": "https://www.youtube.com/watch?v=f6mRIwBAkkQ",
+    "id": "dSAz_Qw_Nqg",
+    "title": "GTA 6 DISC CHALLENGE – Who Can Save the Characters? 😱",
+    "channel": "ALEX VICE RUSH",
+    "published": "2026-12-29T11:32:23Z",
+    "views": 3230309,
+    "likes": 9534,
+    "comments": 17,
+    "views_per_hour": 90589,
+    "url": "https://www.youtube.com/watch?v=dSAz_Qw_Nqg",
+    "keyword": "GTA 6"
+   },
+   {
+    "id": "xbCw41Jhvgo",
+    "title": "What if my water cooled bed pops..",
+    "channel": "CarterPCs",
+    "published": "2026-12-30T01:40:44Z",
+    "views": 1915601,
+    "likes": 68135,
+    "comments": 2064,
+    "views_per_hour": 89016,
+    "url": "https://www.youtube.com/watch?v=xbCw41Jhvgo",
+    "keyword": "what if"
+   },
+   {
+    "id": "V05-nh342A0",
+    "title": "What if it was never luck? ❤️ #hanuman #Divine Protection#shiva #durgamaa #shrikrishna #the hands",
+    "channel": "Airagvi Techlabs",
+    "published": "2026-12-30T06:09:39Z",
+    "views": 1396023,
+    "likes": 17590,
+    "comments": 31,
+    "views_per_hour": 81936,
+    "url": "https://www.youtube.com/watch?v=V05-nh342A0",
+    "keyword": "what if"
+   },
+   {
+    "id": "ci4qssOMgm4",
+    "title": "What If the Strongest Avengers Had to Stop an Incursion ALONE?",
+    "channel": "justhypothetical",
+    "published": "2026-12-29T14:14:46Z",
+    "views": 2699698,
+    "likes": 93464,
+    "comments": 954,
+    "views_per_hour": 81927,
+    "url": "https://www.youtube.com/watch?v=ci4qssOMgm4",
+    "keyword": "what if"
+   },
+   {
+    "id": "Qtxo5EyDA3U",
+    "title": "GTA 6 - Free New Years Gift from Rockstar Spot (Location of Secret New Years Gift) #gta6 #gta",
+    "channel": "iDeaLPlay",
+    "published": "2026-12-30T00:37:22Z",
+    "views": 1429742,
+    "likes": 44639,
+    "comments": 1155,
+    "views_per_hour": 63330,
+    "url": "https://www.youtube.com/watch?v=Qtxo5EyDA3U",
     "keyword": "GTA 6"
    },
    {
@@ -804,35 +816,35 @@
     "title": "In 2027 he’s going to play less GTA 6 and study more",
     "channel": "Saif Shawaf",
     "published": "2026-12-29T14:46:37Z",
-    "views": 1937879,
-    "likes": 20640,
-    "comments": 706,
-    "views_per_hour": 83096,
+    "views": 2030245,
+    "likes": 21668,
+    "comments": 719,
+    "views_per_hour": 62620,
     "url": "https://www.youtube.com/watch?v=mAvkXd2FRPE",
     "keyword": "GTA 6"
    },
    {
-    "id": "ci4qssOMgm4",
-    "title": "What If the Strongest Avengers Had to Stop an Incursion ALONE?",
-    "channel": "justhypothetical",
-    "published": "2026-12-29T14:14:46Z",
-    "views": 1975552,
-    "likes": 74040,
-    "comments": 776,
-    "views_per_hour": 82826,
-    "url": "https://www.youtube.com/watch?v=ci4qssOMgm4",
+    "id": "F0R3Pyy9iJ4",
+    "title": "What If You Got Stuck In An Elevator With KATSEYE? 😨",
+    "channel": "EYEKONIC DAILY",
+    "published": "2026-12-30T01:49:28Z",
+    "views": 1319949,
+    "likes": 5992,
+    "comments": 253,
+    "views_per_hour": 61754,
+    "url": "https://www.youtube.com/watch?v=F0R3Pyy9iJ4",
     "keyword": "what if"
    },
    {
-    "id": "s0P8TjyDTJ0",
-    "title": "Bro really wanted to swallow GTA 6 🥀😭",
-    "channel": "ᴄᴀᴘ...ʜᴏᴏᴅ",
-    "published": "2026-12-28T23:00:10Z",
-    "views": 3086397,
-    "likes": 12577,
-    "comments": 570,
-    "views_per_hour": 78946,
-    "url": "https://www.youtube.com/watch?v=s0P8TjyDTJ0",
+    "id": "ghas9i6xZMg",
+    "title": "Free GTA 6 *Unpatched Glitch* 😭✌️ #GTA5 #GTA6 #Target #YouTubeShorts",
+    "channel": "VerrTV",
+    "published": "2026-12-29T05:42:38Z",
+    "views": 2476396,
+    "likes": 8112,
+    "comments": 45,
+    "views_per_hour": 59689,
+    "url": "https://www.youtube.com/watch?v=ghas9i6xZMg",
     "keyword": "GTA 6"
    },
    {
@@ -840,10 +852,10 @@
     "title": "What If Everyone in the World Became Afraid of Spicy Food, Except You?",
     "channel": "TinyBits",
     "published": "2026-12-29T01:21:43Z",
-    "views": 2615422,
-    "likes": 106074,
-    "comments": 800,
-    "views_per_hour": 71195,
+    "views": 2698677,
+    "likes": 109948,
+    "comments": 838,
+    "views_per_hour": 58876,
     "url": "https://www.youtube.com/watch?v=KZofL50yh-A",
     "keyword": "what if"
    },
@@ -852,11 +864,47 @@
     "title": "먹는걸 양보하면?",
     "channel": "이선생의 영상일기",
     "published": "2026-12-29T08:04:21Z",
-    "views": 2006998,
-    "likes": 17743,
-    "comments": 181,
-    "views_per_hour": 66843,
+    "views": 2256292,
+    "likes": 18774,
+    "comments": 196,
+    "views_per_hour": 57667,
     "url": "https://www.youtube.com/watch?v=AqatVIeij2c",
+    "keyword": "what if"
+   },
+   {
+    "id": "h9ga87xDABE",
+    "title": "What If India Vanished? 😂🇵🇰 Lahore Gets a BEACH! | Part 3",
+    "channel": "TheFunPast",
+    "published": "2026-12-29T12:30:09Z",
+    "views": 1952503,
+    "likes": 13989,
+    "comments": 89,
+    "views_per_hour": 56274,
+    "url": "https://www.youtube.com/watch?v=h9ga87xDABE",
+    "keyword": "what if"
+   },
+   {
+    "id": "rDU6cyI3_Pc",
+    "title": "puede envejecer el personaje al esperar muchos años en #gta6",
+    "channel": "gta2025",
+    "published": "2026-12-29T00:29:38Z",
+    "views": 2283242,
+    "likes": 39466,
+    "comments": 283,
+    "views_per_hour": 48887,
+    "url": "https://www.youtube.com/watch?v=rDU6cyI3_Pc",
+    "keyword": "GTA 6"
+   },
+   {
+    "id": "y5wvcfBHaaY",
+    "title": "What if a passenger jet landed on a moving train?",
+    "channel": "Why Machines",
+    "published": "2026-12-29T08:00:29Z",
+    "views": 1842419,
+    "likes": 6588,
+    "comments": 11,
+    "views_per_hour": 47012,
+    "url": "https://www.youtube.com/watch?v=y5wvcfBHaaY",
     "keyword": "what if"
    },
    {
@@ -864,23 +912,23 @@
     "title": "Rarer Than The Fortnite Pirate Token 🤯 #shorts #fortnite #piratetoken #fortniteinfinite #itemshop",
     "channel": "ClipGD",
     "published": "2026-12-28T23:32:55Z",
-    "views": 1996022,
-    "likes": 40873,
-    "comments": 531,
-    "views_per_hour": 51778,
+    "views": 2099791,
+    "likes": 43078,
+    "comments": 556,
+    "views_per_hour": 44067,
     "url": "https://www.youtube.com/watch?v=xOEreaDbF5Q",
     "keyword": "fortnite"
    },
    {
-    "id": "uYIU0rZ0P_I",
-    "title": "GTA 6: Lucia & Jason Pick a Door... Then Swap 🖤💗 #Shorts",
-    "channel": "Vice City Duo",
-    "published": "2026-12-29T00:00:02Z",
-    "views": 1926494,
-    "likes": 12668,
-    "comments": 5,
-    "views_per_hour": 50568,
-    "url": "https://www.youtube.com/watch?v=uYIU0rZ0P_I",
+    "id": "1tdLXDnSczg",
+    "title": "Sabko GTA 6 Apne Method Se Khelni Hai",
+    "channel": "Kind Raw",
+    "published": "2026-12-29T09:32:30Z",
+    "views": 1454376,
+    "likes": 34283,
+    "comments": 182,
+    "views_per_hour": 38622,
+    "url": "https://www.youtube.com/watch?v=1tdLXDnSczg",
     "keyword": "GTA 6"
    },
    {
@@ -888,167 +936,71 @@
     "title": "世界王者が基地を逆さまに作る理由 #フォートナイト #fortnite",
     "channel": "ジグのフォートナイト競技【速報】",
     "published": "2026-12-29T03:00:12Z",
-    "views": 1636119,
-    "likes": 16122,
-    "comments": 228,
-    "views_per_hour": 46620,
+    "views": 1653542,
+    "likes": 16257,
+    "comments": 230,
+    "views_per_hour": 37414,
     "url": "https://www.youtube.com/watch?v=zg3gUtCYujE",
     "keyword": "fortnite"
    },
    {
-    "id": "_L7QulPDWR0",
-    "title": "GTA 6 für PS4 ist ihr einfach weggefahren 😂",
-    "channel": "VielFlo",
-    "published": "2026-12-28T16:08:44Z",
-    "views": 2041921,
-    "likes": 5350,
-    "comments": 17,
-    "views_per_hour": 44436,
-    "url": "https://www.youtube.com/watch?v=_L7QulPDWR0",
+    "id": "7Aixo2HRW08",
+    "title": "Ranking Funniest GTA 6 Moments",
+    "channel": "Ptolomeo Grisby",
+    "published": "2026-12-29T11:14:09Z",
+    "views": 1223474,
+    "likes": 16151,
+    "comments": 69,
+    "views_per_hour": 34020,
+    "url": "https://www.youtube.com/watch?v=7Aixo2HRW08",
     "keyword": "GTA 6"
    },
    {
-    "id": "DLYD5EDVV-M",
-    "title": "Lucia Has No Patience 😤 #gta6 #shorts",
-    "channel": "Gx-BD GAMING",
-    "published": "2026-12-28T17:28:28Z",
-    "views": 1892503,
-    "likes": 56813,
-    "comments": 1145,
-    "views_per_hour": 42411,
-    "url": "https://www.youtube.com/watch?v=DLYD5EDVV-M",
-    "keyword": "GTA 6"
-   },
-   {
-    "id": "ab7mUe9IrqE",
-    "title": "What If a Truck Were 100 Stories Tall? 🚛",
-    "channel": "Readback Files",
-    "published": "2026-12-28T20:20:18Z",
-    "views": 1704866,
-    "likes": 22570,
-    "comments": 66,
-    "views_per_hour": 40826,
-    "url": "https://www.youtube.com/watch?v=ab7mUe9IrqE",
+    "id": "mOUNbyFTTec",
+    "title": "మీకు చావే లేకపోతే చివరికి ఏం అవుతుందో చూడండి  What If You Could Never Die #shorts #telugucomedy",
+    "channel": "Arey How ",
+    "published": "2026-12-29T02:07:24Z",
+    "views": 1498575,
+    "likes": 28211,
+    "comments": 416,
+    "views_per_hour": 33246,
+    "url": "https://www.youtube.com/watch?v=mOUNbyFTTec",
     "keyword": "what if"
    },
    {
-    "id": "ofoLyik4zOU",
-    "title": "What If We Built the Great Pyramid Today",
-    "channel": "built3D",
-    "published": "2026-12-28T17:12:35Z",
-    "views": 1802862,
-    "likes": 50331,
-    "comments": 952,
-    "views_per_hour": 40163,
-    "url": "https://www.youtube.com/watch?v=ofoLyik4zOU",
-    "keyword": "what if"
-   },
-   {
-    "id": "J0gvHmedZVM",
-    "title": "What if Iron Man Covered Earth with a Armour?",
-    "channel": "WTF-Explained",
-    "published": "2026-12-28T18:23:57Z",
-    "views": 1662920,
-    "likes": 21617,
-    "comments": 154,
-    "views_per_hour": 38054,
-    "url": "https://www.youtube.com/watch?v=J0gvHmedZVM",
-    "keyword": "what if"
-   },
-   {
-    "id": "n9jHER0xAUc",
-    "title": "What if a firefighter gives you a thumbs-up? 👍 #safetytips #survivaltips  #firefighter #shorts",
-    "channel": "Tipwise",
-    "published": "2026-12-28T23:00:32Z",
-    "views": 1449829,
-    "likes": 24233,
-    "comments": 174,
-    "views_per_hour": 37090,
-    "url": "https://www.youtube.com/watch?v=n9jHER0xAUc",
-    "keyword": "what if"
-   },
-   {
-    "id": "PiDGNNQSq1g",
-    "title": "Dragon North Size Comparison in Blox Fruits  #roblox #bloxfruits #shorts",
-    "channel": "TobyKing",
-    "published": "2026-12-28T18:43:14Z",
-    "views": 1469483,
-    "likes": 34888,
-    "comments": 1082,
-    "views_per_hour": 33877,
-    "url": "https://www.youtube.com/watch?v=PiDGNNQSq1g",
-    "keyword": "size comparison"
-   },
-   {
-    "id": "BwAzymLrM-I",
-    "title": "تحدي حلو 😍‼️#fortnite",
-    "channel": "تعبان",
-    "published": "2026-12-29T14:00:36Z",
-    "views": 731749,
-    "likes": 27057,
-    "comments": 11266,
-    "views_per_hour": 30378,
-    "url": "https://www.youtube.com/watch?v=BwAzymLrM-I",
+    "id": "OvKB8Ee8EWI",
+    "title": "Bro said easy 🤣 #alibaba_rcm #alibabalive",
+    "channel": "Alibabalive",
+    "published": "2026-12-29T04:00:01Z",
+    "views": 1205027,
+    "likes": 12857,
+    "comments": 336,
+    "views_per_hour": 27895,
+    "url": "https://www.youtube.com/watch?v=OvKB8Ee8EWI",
     "keyword": "fortnite"
    },
    {
-    "id": "PQJ99Dq68uY",
-    "title": "From a marble to the Las Vegas Sphere",
-    "channel": "Next To Huge",
-    "published": "2026-12-28T17:21:47Z",
-    "views": 1316454,
-    "likes": 3662,
-    "comments": 1,
-    "views_per_hour": 29428,
-    "url": "https://www.youtube.com/watch?v=PQJ99Dq68uY",
-    "keyword": "size comparison"
+    "id": "_KJT7jLtcW8",
+    "title": "Fortnite spoiled Doomsday 6 YEARS ago 🤯🤯🤯 #fortnite #avengers #shorts",
+    "channel": "이민영",
+    "published": "2026-12-29T19:41:52Z",
+    "views": 714865,
+    "likes": 15394,
+    "comments": 363,
+    "views_per_hour": 25994,
+    "url": "https://www.youtube.com/watch?v=_KJT7jLtcW8",
+    "keyword": "fortnite"
    },
    {
-    "id": "PQJ99Dq68uY",
-    "title": "From a marble to the Las Vegas Sphere",
-    "channel": "Next To Huge",
-    "published": "2026-12-28T17:21:47Z",
-    "views": 1316454,
-    "likes": 3662,
-    "comments": 1,
-    "views_per_hour": 29428,
-    "url": "https://www.youtube.com/watch?v=PQJ99Dq68uY",
-    "keyword": "size comparison"
-   },
-   {
-    "id": "aMoStgjwVlw",
-    "title": "What if the Nether Had ONE Hole in the Bottom?",
-    "channel": "King Debris",
-    "published": "2026-12-28T16:29:56Z",
-    "views": 1295335,
-    "likes": 33803,
-    "comments": 3114,
-    "views_per_hour": 28407,
-    "url": "https://www.youtube.com/watch?v=aMoStgjwVlw",
-    "keyword": "what if"
-   },
-   {
-    "id": "yhD9s11hryo",
-    "title": "Choose Wisely! Toddler Manners Part 2 #preschoollife #learning",
-    "channel": "Buble Kids",
-    "published": "2026-12-29T01:02:58Z",
-    "views": 1026699,
-    "likes": 6972,
-    "comments": 0,
-    "views_per_hour": 27712,
-    "url": "https://www.youtube.com/watch?v=yhD9s11hryo",
-    "keyword": "3D animation comparison"
-   },
-   {
-    "id": "7NDyeKN_ctk",
-    "title": "They know the hype 😭 #shorts #fortnite",
-    "channel": "EdithanFN",
-    "published": "2026-12-29T02:00:13Z",
-    "views": 875815,
-    "likes": 10163,
-    "comments": 566,
-    "views_per_hour": 24265,
-    "url": "https://www.youtube.com/watch?v=7NDyeKN_ctk",
+    "id": "sfJxT5lmTvw",
+    "title": "Fortnite vs Minecraft vs Roblox — Who Wins? 🎮",
+    "channel": "GuessThe",
+    "published": "2026-12-29T11:06:33Z",
+    "views": 815537,
+    "likes": 5923,
+    "comments": 546,
+    "views_per_hour": 22598,
+    "url": "https://www.youtube.com/watch?v=sfJxT5lmTvw",
     "keyword": "fortnite"
    },
    {
@@ -1056,35 +1008,47 @@
     "title": "aot size comparison #aot #attackontitan #anime #edit #viral #shorts",
     "channel": "Titan Awakened",
     "published": "2026-12-29T14:52:07Z",
-    "views": 555441,
+    "views": 665093,
     "likes": 0,
-    "comments": 77,
-    "views_per_hour": 23911,
+    "comments": 86,
+    "views_per_hour": 20572,
     "url": "https://www.youtube.com/watch?v=aqo7hXekj7U",
     "keyword": "size comparison"
    },
    {
-    "id": "vhYN5syA-Mk",
-    "title": "Il avait vraiment 1pv pour le coup 😭💀 #fortnite #fortniteclips",
-    "channel": "Nsunda ",
-    "published": "2026-12-28T20:09:09Z",
-    "views": 687980,
-    "likes": 20070,
-    "comments": 202,
-    "views_per_hour": 16402,
-    "url": "https://www.youtube.com/watch?v=vhYN5syA-Mk",
+    "id": "aqo7hXekj7U",
+    "title": "aot size comparison #aot #attackontitan #anime #edit #viral #shorts",
+    "channel": "Titan Awakened",
+    "published": "2026-12-29T14:52:07Z",
+    "views": 665093,
+    "likes": 0,
+    "comments": 86,
+    "views_per_hour": 20572,
+    "url": "https://www.youtube.com/watch?v=aqo7hXekj7U",
+    "keyword": "size comparison"
+   },
+   {
+    "id": "OSL-nsJQigo",
+    "title": "世界王者が使った最強の要塞🏰",
+    "channel": "あふろのフォートナイト大学",
+    "published": "2026-12-29T11:53:58Z",
+    "views": 700308,
+    "likes": 10314,
+    "comments": 102,
+    "views_per_hour": 19839,
+    "url": "https://www.youtube.com/watch?v=OSL-nsJQigo",
     "keyword": "fortnite"
    },
    {
-    "id": "81sXKi9BZBM",
-    "title": "The Battle Bus Driver Is Scared Of Heights  #fortnite",
-    "channel": "First One Out",
-    "published": "2026-12-28T19:17:33Z",
-    "views": 646878,
-    "likes": 5838,
-    "comments": 35,
-    "views_per_hour": 15112,
-    "url": "https://www.youtube.com/watch?v=81sXKi9BZBM",
+    "id": "4al1TtesMUQ",
+    "title": "絶対止まらない電車、止めてみた。#フォートナイト",
+    "channel": "LiaqN【りあん】",
+    "published": "2026-12-29T06:00:04Z",
+    "views": 757029,
+    "likes": 6486,
+    "comments": 108,
+    "views_per_hour": 18376,
+    "url": "https://www.youtube.com/watch?v=4al1TtesMUQ",
     "keyword": "fortnite"
    },
    {
@@ -1092,10 +1056,10 @@
     "title": "Sri Lanka Is Big Enough to Fit Bhutan Inside! 😱🇱🇰🇧🇹 #shorts #facts",
     "channel": "Earthmines Education ",
     "published": "2026-12-30T07:35:11Z",
-    "views": 76220,
+    "views": 140312,
     "likes": 0,
     "comments": 4,
-    "views_per_hour": 11705,
+    "views_per_hour": 8987,
     "url": "https://www.youtube.com/watch?v=vi9x0zKYc_w",
     "keyword": "size comparison"
    },
@@ -1104,10 +1068,10 @@
     "title": "🔥Jurassic Park Herbivores vs REAL Size 🦕 (Wait for the Titanosaurus) #shorts",
     "channel": "Jurassic Games 4K",
     "published": "2026-12-29T23:43:29Z",
-    "views": 141277,
-    "likes": 2123,
-    "comments": 32,
-    "views_per_hour": 9829,
+    "views": 181446,
+    "likes": 2678,
+    "comments": 35,
+    "views_per_hour": 7730,
     "url": "https://www.youtube.com/watch?v=up8rGbvCcAM",
     "keyword": "size comparison"
    },
@@ -1116,36 +1080,72 @@
     "title": "Spiderman ARG Tweenslop  Original vs Meme vs Real Life Size Comparison",
     "channel": "RealCompare",
     "published": "2026-12-29T15:14:49Z",
-    "views": 138382,
-    "likes": 916,
-    "comments": 10,
-    "views_per_hour": 6056,
+    "views": 242012,
+    "likes": 1240,
+    "comments": 15,
+    "views_per_hour": 7574,
     "url": "https://www.youtube.com/watch?v=-Xh6UUKsxCc",
     "keyword": "size comparison"
    },
    {
-    "id": "XTmrEQe3B9s",
-    "title": "TREVOR HENDERSON Monsters Size Comparison 😱 #shorts",
-    "channel": "THE size",
-    "published": "2026-12-28T21:54:17Z",
-    "views": 232369,
-    "likes": 1169,
-    "comments": 7,
-    "views_per_hour": 5781,
-    "url": "https://www.youtube.com/watch?v=XTmrEQe3B9s",
+    "id": "sjug8JoBfxY",
+    "title": "पाकिस्तान VS भारत: किसकी सबसे ऊँची इमारत जीतेगी? 😱 Bahria Icon vs Minerva 3D #facts #3dengineer",
+    "channel": "3D Engineer",
+    "published": "2026-12-29T18:54:25Z",
+    "views": 140916,
+    "likes": 2010,
+    "comments": 330,
+    "views_per_hour": 4981,
+    "url": "https://www.youtube.com/watch?v=sjug8JoBfxY",
+    "keyword": "3D animation comparison"
+   },
+   {
+    "id": "PVvPm7q_BMs",
+    "title": "😱 இவர் நின்னா பூமியே ஒரு பந்து! யார் இவர்? | Hindu Gods Size Comparison Tamil #Shorts",
+    "channel": "Mythology Tamizha",
+    "published": "2026-12-29T11:30:30Z",
+    "views": 159873,
+    "likes": 1475,
+    "comments": 76,
+    "views_per_hour": 4479,
+    "url": "https://www.youtube.com/watch?v=PVvPm7q_BMs",
     "keyword": "size comparison"
    },
    {
-    "id": "XTmrEQe3B9s",
-    "title": "TREVOR HENDERSON Monsters Size Comparison 😱 #shorts",
-    "channel": "THE size",
-    "published": "2026-12-28T21:54:17Z",
-    "views": 232369,
-    "likes": 1169,
-    "comments": 7,
-    "views_per_hour": 5781,
-    "url": "https://www.youtube.com/watch?v=XTmrEQe3B9s",
+    "id": "9FtgNR25jWU",
+    "title": "Spiderman ARG Tweenslop Original vs Meme vs Real Life |Size Comparison (SizeShadow)",
+    "channel": "SizeShadow",
+    "published": "2026-12-29T17:46:01Z",
+    "views": 94588,
+    "likes": 366,
+    "comments": 4,
+    "views_per_hour": 3214,
+    "url": "https://www.youtube.com/watch?v=9FtgNR25jWU",
     "keyword": "size comparison"
+   },
+   {
+    "id": "xf-a69NZ7mY",
+    "title": "Pakistan vs India Military Comparison 2027 😳 Who Would Win? #shorts #viral",
+    "channel": "History and Power",
+    "published": "2026-12-30T12:31:44Z",
+    "views": 30167,
+    "likes": 546,
+    "comments": 136,
+    "views_per_hour": 2827,
+    "url": "https://www.youtube.com/watch?v=xf-a69NZ7mY",
+    "keyword": "3D animation comparison"
+   },
+   {
+    "id": "CmsdO0G0Y6Y",
+    "title": "This Engine Is a Triangle 😳",
+    "channel": "Wonky 3D",
+    "published": "2026-12-30T02:32:31Z",
+    "views": 48587,
+    "likes": 518,
+    "comments": 4,
+    "views_per_hour": 2352,
+    "url": "https://www.youtube.com/watch?v=CmsdO0G0Y6Y",
+    "keyword": "3D animation comparison"
    }
   ]
  },
@@ -1357,523 +1357,541 @@
  },
  "google_trends_intl": [
   {
-   "query": "uebert angel",
+   "query": "fpl price changes",
    "approx_traffic": "100+",
-   "started": "Wed, 30 Dec 2026 05:50:00 -0800",
+   "started": "Wed, 30 Dec 2026 14:50:00 -0800",
    "news": [
     {
-     "title": "Uebert Angel remanded to January 25, 2027",
-     "source": "Herald.co.zw",
-     "url": "https://www.heraldonline.co.zw/uebert-angel-remanded-to-january-25-2027/"
+     "title": "FPL Price Changes: De Cuyper, Havertz and Wirtz Fall",
+     "source": "Fantasy Football Fix",
+     "url": "https://www.fantasyfootballfix.com/blog-index/fpl-price-changes-30-dec/"
     },
     {
-     "title": "Uebert Angel is expected back in court today",
-     "source": "ZBC NEWS",
-     "url": "https://www.zbcnews.co.zw/uebert-angel-is-expected-back-in-court-today/"
+     "title": "FPL player price changes - risers, fallers and top transfers for Gameweek 18",
+     "source": "Premier League",
+     "url": "https://www.premierleague.com/en/news/2884829/fpl-player-price-changes-risers-fallers-and-top-transfers-for-gameweek-18"
     }
    ],
    "geo": "GB"
   },
   {
-   "query": "airport",
+   "query": "camryn manheim",
    "approx_traffic": "100+",
-   "started": "Wed, 30 Dec 2026 05:50:00 -0800",
+   "started": "Wed, 30 Dec 2026 14:50:00 -0800",
    "news": [
     {
-     "title": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona"
-    },
-    {
-     "title": "Two F-16 Fighter Jets Collide on Tarmac at Arizona Airport",
-     "source": "TODAY.com",
-     "url": "https://www.today.com/video/f-16-fighter-jets-collide-on-tarmac-at-tucson-international-airport-276081733667"
-    }
-   ],
-   "geo": "GB"
-  },
-  {
-   "query": "scuderia ferrari",
-   "approx_traffic": "200+",
-   "started": "Wed, 30 Dec 2026 05:40:00 -0800",
-   "news": [
-    {
-     "title": "Lewis Hamilton's 2026 Christmas present to Ferrari F1 staff revealed",
-     "source": "Motorsport.com",
-     "url": "https://www.motorsport.com/f1/news/lewis-hamiltons-2026-christmas-present-to-ferrari-f1-staff-revealed/10885591/"
-    },
-    {
-     "title": "Generous F1 legend Lewis Hamilton, 41, sends sweet Christmas present to ALL of Ferrari’s 1,600 staff",
-     "source": "The Sun",
-     "url": "https://www.thesun.co.uk/sport/41537703/lewis-hamilton-ferrari-staff-christmas-gift/"
-    }
-   ],
-   "geo": "GB"
-  },
-  {
-   "query": "west bromwich albion f.c.",
-   "approx_traffic": "20000+",
-   "started": "Wed, 30 Dec 2026 05:30:00 -0800",
-   "news": [
-    {
-     "title": "James Morrison | We didn't learn from our mistakes & got heavily punished",
-     "source": "West Bromwich Albion",
-     "url": "https://www.wba.co.uk/news/james-morrison-we-didnt-learn-our-mistakes-got-heavily-punished"
-    },
-    {
-     "title": "West Brom 0-6 Preston: 'Almost complete performance,' says PNE boss",
-     "source": "BBC",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cwg770x37ez5o"
-    }
-   ],
-   "geo": "GB"
-  },
-  {
-   "query": "edinburgh",
-   "approx_traffic": "1000+",
-   "started": "Wed, 30 Dec 2026 05:30:00 -0800",
-   "news": [
-    {
-     "title": "Vikings lead thousands in torchlight procession through Edinburgh",
-     "source": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c60rrzk1dlkno"
-    },
-    {
-     "title": "'River of fire' event launches Edinburgh's four-day Hogmanay festival",
-     "source": "The Herald",
-     "url": "https://www.heraldscotland.com/news/26853273.river-fire-event-launches-edinburghs-four-day-hogmanay-festival/"
-    }
-   ],
-   "geo": "GB"
-  },
-  {
-   "query": "bishop auckland burglary gifts returned",
-   "approx_traffic": "200+",
-   "started": "Wed, 30 Dec 2026 05:30:00 -0800",
-   "news": [
-    {
-     "title": "Bishop Auckland family's Christmas presents recovered after theft",
-     "source": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm79982l7r3yo"
-    },
-    {
-     "title": "Presents returned just before Christmas after burglary as two teenagers arrested",
-     "source": "The Northern Echo",
-     "url": "https://www.thenorthernecho.co.uk/news/26841346.stolen-christmas-presents-returned-two-teenagers-arrested/"
-    }
-   ],
-   "geo": "GB"
-  },
-  {
-   "query": "m5 traffic",
-   "approx_traffic": "200+",
-   "started": "Wed, 30 Dec 2026 05:20:00 -0800",
-   "news": [
-    {
-     "title": "Major motorway closed in BOTH directions with drivers stuck in 60-min delays",
-     "source": "The Sun",
-     "url": "https://www.thesun.co.uk/news/41558288/m5-closed-police-incident-delays/"
-    },
-    {
-     "title": "M5 blocked northbound after crash between Cheltenham and Tewkesbury - live updates",
-     "source": "Gloucestershire Live",
-     "url": "https://www.gloucestershirelive.co.uk/news/cheltenham-news/m5-blocked-northbound-after-crash-11294654"
-    }
-   ],
-   "geo": "GB"
-  },
-  {
-   "query": "rabby nzingoula",
-   "approx_traffic": "500+",
-   "started": "Wed, 30 Dec 2026 05:10:00 -0800",
-   "news": [
-    {
-     "title": "Football Association Statement | Rabby Nzingoula",
-     "source": "West Bromwich Albion",
-     "url": "https://www.wba.co.uk/news/football-association-statement-rabby-nzingoula"
-    },
-    {
-     "title": "Rabby Nzingoula: West Bromwich Albion midfielder charged by FA after sending-off at Lincoln City",
-     "source": "BBC",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cwg77074rznno"
-    }
-   ],
-   "geo": "GB"
-  },
-  {
-   "query": "oliver skipp",
-   "approx_traffic": "10000+",
-   "started": "Wed, 30 Dec 2026 05:10:00 -0800",
-   "news": [
-    {
-     "title": "Norwich City 1-0 Charlton Athletic: Jon Dahl Tomasson reign starts with win",
-     "source": "BBC",
-     "url": "https://www.bbc.co.uk/sport/football/live/cj2006e6nv9lt"
-    },
-    {
-     "title": "Jones frustrated by refereeing decisions in Norwich loss",
-     "source": "Charlton Athletic Football Club",
-     "url": "https://www.cafc.co.uk/news/jones-frustrated-refereeing-decisions-norwich-loss"
-    }
-   ],
-   "geo": "GB"
-  },
-  {
-   "query": "declan rice",
-   "approx_traffic": "200+",
-   "started": "Wed, 30 Dec 2026 05:10:00 -0800",
-   "news": [
-    {
-     "title": "Declan Rice must join Real Madrid - Marko Arnautovic",
-     "source": "ESPN",
-     "url": "https://www.espn.co.uk/football/story/_/id/50908676/declan-rice-real-madrid-marko-arnautovic"
-    },
-    {
-     "title": "Arsenal transfer: Declan Rice tipped to leave for Real Madrid: ‘You’re 100 per cent there’",
-     "source": "Football365",
-     "url": "https://www.football365.com/news/arsenal-transfer-declan-rice-leave-real-madrid-arnautovic"
-    }
-   ],
-   "geo": "GB"
-  },
-  {
-   "query": "diogenes vinicius",
-   "approx_traffic": "200+",
-   "started": "Wed, 30 Dec 2026 05:40:00 -0800",
-   "news": [
-    {
-     "title": "Corpo de Diógenes, goleiro do Santos, é encontrado após acidente em Búzios",
-     "source": "G1",
-     "url": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/30/corpo-acidente-buzios.ghtml"
-    },
-    {
-     "title": "Vídeo mostra lancha com Diógenes inclinando antes de tragédia no RJ; veja",
-     "source": "UOL",
-     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/30/imagens-lancha-diogenes-goleiro-santos.ghtm"
-    }
-   ],
-   "geo": "CA"
-  },
-  {
-   "query": "united",
-   "approx_traffic": "500+",
-   "started": "Wed, 30 Dec 2026 05:20:00 -0800",
-   "news": [
-    {
-     "title": "United Airlines passenger injured after charger catches fire on flight to Toronto preparing for takeoff at Chicago O'Hare airport",
-     "source": "ABC7 Chicago",
-     "url": "https://abc7chicago.com/post/1-burned-charger-ohare-chicago-police-say-emergency-vehicles-seen-airport-tarmac/20206306/"
-    },
-    {
-     "title": "United Airlines passenger burned after electronic device catches fire on plane at O'Hare",
-     "source": "NBC 5 Chicago",
-     "url": "https://www.nbcchicago.com/news/local/united-airlines-passenger-burned-after-electronic-device-catches-fire-on-plane-at-ohare/4034182/"
-    }
-   ],
-   "geo": "CA"
-  },
-  {
-   "query": "hilary swank",
-   "approx_traffic": "200+",
-   "started": "Wed, 30 Dec 2026 05:20:00 -0800",
-   "news": [
-    {
-     "title": "Hilary Swank announces birth of 3rd baby at 52",
-     "source": "Global News",
-     "url": "https://globalnews.ca/news/12208880/hilary-swank-announces-birth-baby-at-52/"
-    },
-    {
-     "title": "Hilary Swank Welcomes Baby No. 3 with Husband Philip Schneider: ‘Best Christmas Gift Ever’",
+     "title": "Camryn Manheim Reveals 110-Pound Weight Loss via a GLP-1: ‘This Has Been a Miracle for Me’ (Exclusive)",
      "source": "People.com",
-     "url": "https://people.com/hilary-swank-welcomes-third-baby-best-christmas-gift-12199359"
-    }
-   ],
-   "geo": "CA"
-  },
-  {
-   "query": "cyber attack",
-   "approx_traffic": "100+",
-   "started": "Wed, 30 Dec 2026 05:20:00 -0800",
-   "news": [
-    {
-     "title": "India’s Central Bank Plans Tighter Cybersecurity Oversight",
-     "source": "Bloomberg.com",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-29/india-s-central-bank-plans-tighter-cybersecurity-oversight"
+     "url": "https://people.com/camryn-manheim-reveals-110-pound-weight-loss-with-glp1-12410124"
     },
     {
-     "title": "Bank Of India Hit By Cyberattack, Hackers Drain 67 Accounts Of Rs 5.22 Crore",
-     "source": "NDTV",
-     "url": "https://www.ndtv.com/business-news/bank-of-india-hit-by-cyberattack-hackers-drain-67-accounts-of-rs-5-22-crore-12529771"
+     "title": "‘Law & Order’ Star Reveals ‘Mortifying’ Effect of 110-Pound Weight Loss",
+     "source": "Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/law-order-star-reveals-mortifying-175654709.html"
     }
    ],
-   "geo": "CA"
+   "geo": "GB"
   },
   {
-   "query": "princess kate",
-   "approx_traffic": "100+",
-   "started": "Wed, 30 Dec 2026 05:10:00 -0800",
-   "news": [
-    {
-     "title": "Lipreader reveals Kate's 9-word message to young royals at Christmas walkabout",
-     "source": "Daily Express",
-     "url": "https://www.express.co.uk/news/royal/2277227/what-really-happened-princess-kate-georgina-sperling"
-    },
-    {
-     "title": "Body language expert analyses royal newbie's Princess Kate encounter",
-     "source": "Daily Mail",
-     "url": "https://www.dailymail.com/news/article-16395271/Sandringham-Georgina-Sperling-royal-protocol-leapfrogging-Princess-Wales.html"
-    }
-   ],
-   "geo": "CA"
-  },
-  {
-   "query": "bill gates",
-   "approx_traffic": "100+",
-   "started": "Wed, 30 Dec 2026 05:10:00 -0800",
-   "news": [
-    {
-     "title": "Bill Gates Has Donated at Least $10 Billion to a New Nonprofit",
-     "source": "The New York Times",
-     "url": "https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html"
-    },
-    {
-     "title": "Bill Gates’ new $10.2 billion nonprofit has no employees, two unpaid directors, and the freedom to lobby",
-     "source": "Fortune",
-     "url": "https://fortune.com/article/bill-gates-10-billion-nonprofit-lobbying-gates-foundation/"
-    }
-   ],
-   "geo": "CA"
-  },
-  {
-   "query": "diogenes",
-   "approx_traffic": "100+",
-   "started": "Wed, 30 Dec 2026 05:10:00 -0800",
-   "news": [
-    {
-     "title": "Santos GK Diógenes dies after boating accident that killed 3 others",
-     "source": "ESPN",
-     "url": "https://www.espn.com/soccer/story/_/id/50919389/santos-diogenes-dies-boating-accident-killed-3-others"
-    },
-    {
-     "title": "Santos goalkeeper Diogenes Vinicius missing after boating accident that killed three",
-     "source": "Sportsnet.ca",
-     "url": "https://www.sportsnet.ca/soccer/article/santos-goalkeeper-diogenes-vinicius-missing-after-boating-accident-that-killed-three/"
-    }
-   ],
-   "geo": "CA"
-  },
-  {
-   "query": "90 million lottery winner canada",
-   "approx_traffic": "50000+",
-   "started": "Wed, 30 Dec 2026 05:00:00 -0800",
-   "news": [
-    {
-     "title": "Lotto Max jackpot climbs to $90M for second time in history",
-     "source": "Global News",
-     "url": "https://globalnews.ca/news/12208955/lottomax-jackpot-ontario/"
-    },
-    {
-     "title": "One ticket wins $90 million lottery jackpot in Canada just days before 2027",
-     "source": "insauga.com",
-     "url": "https://www.insauga.com/one-ticket-wins-90-million-lottery-jackpot-in-canada-just-days-before-2027/"
-    }
-   ],
-   "geo": "CA"
-  },
-  {
-   "query": "brad keselowski",
-   "approx_traffic": "100+",
-   "started": "Wed, 30 Dec 2026 05:00:00 -0800",
-   "news": [
-    {
-     "title": "Brad Keselowski has signed a new deal for 2027",
-     "source": "RacingNews.co",
-     "url": "https://racingnews.co/2026/12/29/brad-keselowski-has-signed-a-new-deal-for-2027/"
-    },
-    {
-     "title": "Brad Keselowski Teases 2027 NASCAR Contract",
-     "source": "Heavy.com",
-     "url": "https://heavy.com/sports/nascar/brad-keselowski-teases-2027-nascar-contract/"
-    }
-   ],
-   "geo": "CA"
-  },
-  {
-   "query": "femme",
-   "approx_traffic": "500+",
-   "started": "Wed, 30 Dec 2026 04:50:00 -0800",
-   "news": [
-    {
-     "title": "Une jeune femme meurt écrasée par une porte de parking à Nantes, devant les yeux impuissants de témoins",
-     "source": "Ouest-France",
-     "url": "https://www.ouest-france.fr/societe/faits-divers/ecrasee-par-une-porte-de-parking-une-jeune-femme-decede-ce-mardi-soir-a-nantes-c02164a0-03cc-11f2-a857-f1736a6d7287"
-    },
-    {
-     "title": "Une jeune femme meurt écrasée par une porte de parking à Nantes, les pompiers impuissants",
-     "source": "franceinfo",
-     "url": "https://www.franceinfo.fr/faits-divers/une-jeune-femme-meurt-ecrasee-par-une-porte-de-parking-a-nantes-les-pompiers-impuissants_8349758.html"
-    }
-   ],
-   "geo": "CA"
-  },
-  {
-   "query": "new year's eve",
-   "approx_traffic": "10000+",
-   "started": "Wed, 30 Dec 2026 05:00:00 -0800",
-   "news": [
-    {
-     "title": "Where to catch the fireworks in your city this New Year's Eve",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "url": "https://www.abc.net.au/news/2026-12-30/new-years-eve-explainer-national-fireworks-transport/107506932"
-    },
-    {
-     "title": "Why Sydney’s New Year’s Eve fireworks promise to be the most spectacular yet",
-     "source": "SMH.com.au",
-     "url": "https://www.smh.com.au/national/nsw/why-sydney-s-new-year-s-eve-fireworks-promise-to-be-the-most-spectacular-yet-20261229-p61p8i.html"
-    }
-   ],
-   "geo": "AU"
-  },
-  {
-   "query": "diogenes santos",
+   "query": "lea seydoux",
    "approx_traffic": "200+",
-   "started": "Wed, 30 Dec 2026 04:40:00 -0800",
+   "started": "Wed, 30 Dec 2026 14:40:00 -0800",
    "news": [
     {
-     "title": "Corpo de goleiro do Santos é encontrado após acidente em Búzios",
-     "source": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-em-buzios"
+     "title": "Personne n’était préparé à cette choré enflammée de Léa Seydoux sur du Michael Jackson",
+     "source": "Le HuffPost",
+     "url": "https://www.huffingtonpost.fr/divertissement/article/lea-seydoux-fait-une-choregraphie-sur-du-michael-jackson-et-personne-n-etait-prepare_380658.html"
     },
     {
-     "title": "Bombeiros encontram corpo em local de acidente com lancha em Búzios; IML vai identificar",
-     "source": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/bombeiros-encontram-corpo-em-local-de-acidente-com-lancha-em-buzios-iml-vai-identificar/"
+     "title": "Cette incroyable vidéo de Léa Seydoux, qui fait sensation en dansant comme Michael Jackson sur Smooth Criminal",
+     "source": "Madame Figaro",
+     "url": "https://madame.lefigaro.fr/celebrites/actu-people/cette-incroyable-video-de-lea-seydoux-qui-fait-sensation-en-dansant-comme-michael-jackson-sur-smooth-criminal-20261230"
     }
    ],
-   "geo": "AU"
+   "geo": "GB"
   },
   {
-   "query": "daniel craig",
-   "approx_traffic": "100+",
-   "started": "Wed, 30 Dec 2026 04:40:00 -0800",
+   "query": "new years honours list",
+   "approx_traffic": "2000+",
+   "started": "Wed, 30 Dec 2026 14:30:00 -0800",
    "news": [
     {
-     "title": "Daniel Craig & Tom Hardy's 105-Minute Crime Thriller Hits Free Streaming Ahead of Statham-Led Sequel",
-     "source": "IMDb",
-     "url": "https://www.imdb.com/news/ni66171423/?ref_=tt_nwr_1"
+     "title": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris"
     },
     {
-     "title": "Daniel Craig & Tom Hardy's 105-Minute Crime Thriller Hits Free Streaming Ahead of Statham-Led Sequel",
-     "source": "MovieWeb",
-     "url": "https://movieweb.com/layer-cake-streaming-free-december-2026/"
+     "title": "Knighthood for Wallace And Gromit creator in New Year Honours - as Lando Norris and Shirley Ballas made MBEs",
+     "source": "Sky News",
+     "url": "https://news.sky.com/story/knighthood-for-wallace-and-gromit-creator-in-new-year-honours-as-lando-norris-and-shirley-ballas-made-mbes-13628619"
     }
    ],
-   "geo": "AU"
+   "geo": "GB"
   },
   {
-   "query": "s-400 missile system",
-   "approx_traffic": "200+",
-   "started": "Wed, 30 Dec 2026 03:50:00 -0800",
-   "news": [
-    {
-     "title": "Turkiye says Russian-made S-400 missile systems have left the country",
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country"
-    },
-    {
-     "title": "Turkey says its Russian S-400 defence systems have left the country",
-     "source": "Reuters",
-     "url": "https://www.reuters.com/world/middle-east/turkey-says-its-russian-s-400-defence-systems-have-left-country-2026-12-30/"
-    }
-   ],
-   "geo": "AU"
-  },
-  {
-   "query": "sydney thunder vs perth scorchers standings",
-   "approx_traffic": "10000+",
-   "started": "Wed, 30 Dec 2026 03:40:00 -0800",
-   "news": [
-    {
-     "title": "Bosisto joins squad for Perth clash at Optus Stadium",
-     "source": "Sydney Thunder",
-     "url": "https://www.sydneythunder.com.au/news/4628916/bosisto-joins-squad-for-perth-clash-at-optus-stadium"
-    },
-    {
-     "title": "Gilkes' 99 problems leave Scorchers Thunder struck",
-     "source": "cricket.com.au",
-     "url": "https://www.cricket.com.au/news/4629246"
-    }
-   ],
-   "geo": "AU"
-  },
-  {
-   "query": "bbl table",
-   "approx_traffic": "100+",
-   "started": "Wed, 30 Dec 2026 03:20:00 -0800",
-   "news": [
-    {
-     "title": "All-round Spoors hits the roof in matchwinning display",
-     "source": "Cricinfo",
-     "url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/hobart-hurricanes-vs-melbourne-stars-16th-match-1545513/match-report"
-    },
-    {
-     "title": "Hobart Hurricanes v Melbourne Stars | BBL|16",
-     "source": "cricket.com.au",
-     "url": "https://www.cricket.com.au/videos/4629046/hobart-hurricanes-v-melbourne-stars-bbl16"
-    }
-   ],
-   "geo": "AU"
-  },
-  {
-   "query": "kyrgyzstan",
-   "approx_traffic": "100+",
-   "started": "Wed, 30 Dec 2026 03:00:00 -0800",
-   "news": [
-    {
-     "title": "After EU's unprecedented crypto ban, Kyrgyzstan shuts down 96 companies amid Russia sanctions evasion concerns",
-     "source": "The Kyiv Independent",
-     "url": "https://kyivindependent.com/after-eus-unprecedented-crypto-ban-kyrgyzstan-shuts-down-96-companies-amid-russia-sanctions-evasion-concerns/"
-    },
-    {
-     "title": "Kyrgyzstan Targets Sanctions Evasion With Company Closures and Tighter Cryptocurrency Controls",
-     "source": "UNITED24 Media",
-     "url": "https://united24media.com/world/kyrgyzstan-targets-sanctions-evasion-with-company-closures-and-tighter-cryptocurrency-controls-25693"
-    }
-   ],
-   "geo": "AU"
-  },
-  {
-   "query": "corey rocchiccioli",
+   "query": "new year honours list 2027",
    "approx_traffic": "1000+",
-   "started": "Wed, 30 Dec 2026 02:50:00 -0800",
+   "started": "Wed, 30 Dec 2026 14:30:00 -0800",
    "news": [
     {
-     "title": "'Worst in a while': Spinner's brutal Test admission... and near Baggy Green disaster",
-     "source": "Fox Sports",
-     "url": "https://www.foxsports.com.au/en-AU/news/cricket/cricket-2026-mitch-swepson-press-conference-return-to-australia-test-team-baggy-green-story/p738em4te47y1fhhnl1q0zivr"
+     "title": "The Military and Civilian Divisions of the New Year Honours 2027",
+     "source": "GOV.UK",
+     "url": "https://www.gov.uk/government/news/the-military-and-civilian-divisions-of-the-new-year-honours-2027"
     },
     {
-     "title": "Rocchiccioli reflects on whirlwind debut, finger injury and India dreams",
-     "source": "SEN",
-     "url": "https://www.sen.com.au/news/2026/12/30/cricket-corey-rocchiccioli-tom-morris-interview-india-finger-injury"
+     "title": "Cricketer Woakes among New Year Honours recipients",
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c67998qeree2o"
+    }
+   ],
+   "geo": "GB"
+  },
+  {
+   "query": "olivia wilde",
+   "approx_traffic": "2000+",
+   "started": "Wed, 30 Dec 2026 14:30:00 -0800",
+   "news": [
+    {
+     "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite"
+    },
+    {
+     "title": "Author calls Seth Rogen unattractive ... then backtracks after his mother weighs in",
+     "source": "The Telegraph",
+     "url": "https://www.telegraph.co.uk/news/2026/12/30/author-calls-seth-rogen-unattractive-backtracks-mother/"
+    }
+   ],
+   "geo": "GB"
+  },
+  {
+   "query": "premier league top scorers this season",
+   "approx_traffic": "200+",
+   "started": "Wed, 30 Dec 2026 14:30:00 -0800",
+   "news": [
+    {
+     "title": "Haaland becomes 16th top scorer in Premier League history",
+     "source": "Manchester City FC",
+     "url": "https://www.mancity.com/news/mens/erling-haaland-premier-league-scoring-chart-63930851"
+    },
+    {
+     "title": "Premier League top scorers: Barnes double takes him to ten",
+     "source": "jadwallive.com",
+     "url": "https://jadwallive.com/en/news/23423"
+    }
+   ],
+   "geo": "GB"
+  },
+  {
+   "query": "angelina jolie",
+   "approx_traffic": "200+",
+   "started": "Wed, 30 Dec 2026 14:30:00 -0800",
+   "news": [
+    {
+     "title": "Why Angelina Jolie is estranged from famous dad Jon Voight — inside their tumultuous relationship",
+     "source": "www.hellomagazine.com",
+     "url": "https://www.hellomagazine.com/us/943510/angelina-jolie-estrangement-from-famous-dad-jon-voight/"
+    },
+    {
+     "title": "Jon Voight: Bio And Career Highlights",
+     "source": "Bored Panda",
+     "url": "https://www.boredpanda.com/jon-voight-bio-and-career-highlights/"
+    }
+   ],
+   "geo": "GB"
+  },
+  {
+   "query": "chisnall darts",
+   "approx_traffic": "2000+",
+   "started": "Wed, 30 Dec 2026 14:20:00 -0800",
+   "news": [
+    {
+     "title": "World Darts Championship 2027 LIVE: Luke Humphries vs Jermaine Wattimena - scores, results & updates",
+     "source": "BBC",
+     "url": "https://www.bbc.co.uk/sport/darts/live/crwy478ggydlt"
+    },
+    {
+     "title": "Ryan Joyce v Dave Chisnall World Darts Championship odds",
+     "source": "news.bet365.com",
+     "url": "https://news.bet365.com/en-gb/article/ryan-joyce-v-dave-chisnall-world-darts-championship-odds/2026123014205951076"
+    }
+   ],
+   "geo": "GB"
+  },
+  {
+   "query": "tui data breach",
+   "approx_traffic": "200+",
+   "started": "Wed, 30 Dec 2026 14:20:00 -0800",
+   "news": [
+    {
+     "title": "TUI customers warned passport details were breached in cyber attack",
+     "source": "The Telegraph",
+     "url": "https://www.telegraph.co.uk/news/2026/12/30/tui-customers-passport-details-breached-cyber-attack/"
+    },
+    {
+     "title": "TUI Airline and travel organisation Connections reportedly affected by data breach",
+     "source": "Aviation24.be",
+     "url": "https://www.aviation24.be/airlines/tui-aviation/tui-fly-belgium/tui-airline-and-travel-organisation-connections-reportedly-affected-by-data-breach/"
+    }
+   ],
+   "geo": "GB"
+  },
+  {
+   "query": "sootoday.com",
+   "approx_traffic": "100+",
+   "started": "Wed, 30 Dec 2026 14:50:00 -0800",
+   "news": [
+    {
+     "title": "58-year-old sexually assaulted someone known to them: police",
+     "source": "SooToday.com",
+     "url": "https://www.sootoday.com/city-police-beat/58-year-old-sexually-assaulted-someone-known-to-them-police-13178154"
+    },
+    {
+     "title": "Sault sexual assault suspect arrested Christmas Day",
+     "source": "CTV News",
+     "url": "https://www.ctvnews.ca/northern-ontario/article/sault-sexual-assault-suspect-arrested-christmas-day/"
+    }
+   ],
+   "geo": "CA"
+  },
+  {
+   "query": "ms. rachel",
+   "approx_traffic": "200+",
+   "started": "Wed, 30 Dec 2026 14:20:00 -0800",
+   "news": [
+    {
+     "title": "Ms. Rachel Being Sued on 7 Counts by Former Business Partners Over ‘Songs for Littles’ Trademark",
+     "source": "Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/ms-rachel-being-sued-7-153359026.html"
+    },
+    {
+     "title": "Ms Rachel sued by ex-business partners, say they developed 'Songs for Littles' together before her viral fame",
+     "source": "Fox News",
+     "url": "https://www.foxnews.com/media/ms-rachel-sued-ex-business-partners-developed-songs-littles-before-viral-fame"
+    }
+   ],
+   "geo": "CA"
+  },
+  {
+   "query": "québec",
+   "approx_traffic": "100+",
+   "started": "Wed, 30 Dec 2026 14:20:00 -0800",
+   "news": [
+    {
+     "title": "Tempête hivernale au Québec | Plus de 120 000 foyers sont privés d’électricité",
+     "source": "La Presse",
+     "url": "https://www.lapresse.ca/actualites/2026-12-29/tempete-hivernale-au-quebec/plus-de-120-000-foyers-sont-prives-d-electricite.php"
+    },
+    {
+     "title": "Première opération de chargement de la neige dès le 2 janvier à Montréal",
+     "source": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2310532/premiere-operation-chargement-neige-2-janvier-montreal"
+    }
+   ],
+   "geo": "CA"
+  },
+  {
+   "query": "premier league stats",
+   "approx_traffic": "100+",
+   "started": "Wed, 30 Dec 2026 14:10:00 -0800",
+   "news": [
+    {
+     "title": "Aston Villa v Liverpool: Premier League – live",
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates"
+    },
+    {
+     "title": "Team news: Confirmed Liverpool line-up v Aston Villa",
+     "source": "Liverpool FC",
+     "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa"
+    }
+   ],
+   "geo": "CA"
+  },
+  {
+   "query": "newcastle united f.c. vs nottingham forest standings",
+   "approx_traffic": "2000+",
+   "started": "Wed, 30 Dec 2026 14:00:00 -0800",
+   "news": [
+    {
+     "title": "Newcastle 2-2 Nottingham Forest: Four-goal thriller at St James' Park with Dan Burn sent off",
+     "source": "BBC",
+     "url": "https://www.bbc.com/sport/football/live/cm4gg284p3qjt"
+    },
+    {
+     "title": "Newcastle 2-2 Nottm Forest (Dec 30, 2026) Game Analysis",
+     "source": "ESPN",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879187"
+    }
+   ],
+   "geo": "CA"
+  },
+  {
+   "query": "crystal palace f.c. vs afc bournemouth standings",
+   "approx_traffic": "500+",
+   "started": "Wed, 30 Dec 2026 13:50:00 -0800",
+   "news": [
+    {
+     "title": "Liverpool battle back to hit 10-man Aston Villa for five",
+     "source": "BreakingNews.ie",
+     "url": "https://www.breakingnews.ie/soccer/liverpool-battle-back-to-hit-10-man-aston-villa-for-five-1347298649.html"
+    },
+    {
+     "title": "‘Challenging but rewarding’: Fermanagh foster couple made MBEs for taking in more than 80 children",
+     "source": "BreakingNews.ie",
+     "url": "https://www.breakingnews.ie/ireland/challenging-but-rewarding-fermanagh-foster-couple-made-mbes-for-taking-in-more-than-80-children-1162252968.html"
+    }
+   ],
+   "geo": "CA"
+  },
+  {
+   "query": "jour de l'an",
+   "approx_traffic": "100+",
+   "started": "Wed, 30 Dec 2026 13:50:00 -0800",
+   "news": [
+    {
+     "title": "Où célébrer l’arrivée de 2027 à Montréal?",
+     "source": "Radio-Canada",
+     "url": "https://ici.radio-canada.ca/article/info/2310200/suggestions-activites-reveillon-jour-de-lan-2027"
+    },
+    {
+     "title": "31 décembre 2026 | Le Grand Minuit: un party gratuit pour accueillir 2027 au Vieux-Port de Montréal",
+     "source": "98.5 Montréal",
+     "url": "https://www.985fm.ca/audio/824330/le-grand-minuit-un-party-gratuit-pour-accueillir-2027-au-vieux-port-de-montreal"
+    }
+   ],
+   "geo": "CA"
+  },
+  {
+   "query": "adenoviruses",
+   "approx_traffic": "500+",
+   "started": "Wed, 30 Dec 2026 13:40:00 -0800",
+   "news": [
+    {
+     "title": "Adenovirus: Your ‘mystery virus’ probably isn’t a mystery after all",
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/health/cold-and-flu/adenovirus-mystery-virus-cold-flu-season-rcna616971"
+    },
+    {
+     "title": "Rates of respiratory viruses are high, but there's no \"mystery illness\" this winter, doctors say",
+     "source": "CBS News",
+     "url": "https://www.cbsnews.com/news/respiratory-virus-winter-mystery-illness/"
+    }
+   ],
+   "geo": "CA"
+  },
+  {
+   "query": "karine vanasse",
+   "approx_traffic": "200+",
+   "started": "Wed, 30 Dec 2026 13:40:00 -0800",
+   "news": [
+    {
+     "title": "Karine Vanasse dévoile des photos de son voyage en amoureux à travers le Québec",
+     "source": "TVA Nouvelles",
+     "url": "https://www.tvanouvelles.ca/2026/12/30/karine-vanasse-devoile-des-photos-de-son-voyage-en-amoureux-a-travers-le-quebec"
+    },
+    {
+     "title": "Karine Vanasse et son amoureux ont fait une escapade romantique jusqu’en Gaspésie",
+     "source": "Noovo Moi",
+     "url": "https://www.noovomoi.ca/en-vedette/actualites-potins/article/karine-vanasse-et-son-amoureux-ont-fait-une-escapade-romantique-jusquen-gaspesie/"
+    }
+   ],
+   "geo": "CA"
+  },
+  {
+   "query": "connor storrie",
+   "approx_traffic": "100+",
+   "started": "Wed, 30 Dec 2026 13:30:00 -0800",
+   "news": [
+    {
+     "title": "Marvel's Ghost Rider reboot officialy casts its villain",
+     "source": "Polygon.com",
+     "url": "https://www.polygon.com/marvels-ghost-rider-reboot-officialy-casts-its-villain/"
+    },
+    {
+     "title": "Ghost Rider Casting Update Reveals Big Plot Point for Ryan Gosling MCU Movie",
+     "source": "SuperHeroHype",
+     "url": "https://www.superherohype.com/movies/721474-ghost-rider-casting-update-love-interest-ryan-gosling-mcu-movie"
+    }
+   ],
+   "geo": "CA"
+  },
+  {
+   "query": "public holidays 2027",
+   "approx_traffic": "100+",
+   "started": "Wed, 30 Dec 2026 14:50:00 -0800",
+   "news": [
+    {
+     "title": "How to use 20 days of annual leave to get 51 days off in 2027",
+     "source": "SMH.com.au",
+     "url": "https://www.smh.com.au/traveller/reviews-and-advice/how-to-use-20-days-of-annual-leave-to-get-51-days-off-in-2027-20261229-p61opn.html"
+    },
+    {
+     "title": "Make the most of Australia’s 2027 public holidays: Turn 20 days annual leave into 51 days off",
+     "source": "7NEWS",
+     "url": "https://7news.com.au/lifestyle/make-the-most-of-australias-2027-public-holidays-turn-20-days-annual-leave-into-51-days-off-c-23348640"
     }
    ],
    "geo": "AU"
   },
   {
-   "query": "sandra bullock",
-   "approx_traffic": "500+",
-   "started": "Wed, 30 Dec 2026 02:50:00 -0800",
+   "query": "ginny weasley harry potter series",
+   "approx_traffic": "2000+",
+   "started": "Wed, 30 Dec 2026 14:40:00 -0800",
    "news": [
     {
-     "title": "Sandra Bullock Settles a 31-Year Debate About Her Classic '90s Hit, Says It \"Is a Christmas Movie\"",
+     "title": "Who Is Bonnie Hill? Meet the New Ginny Weasley Actress in HBO’s ‘Harry Potter’ Series & Find Out Why She’s Replacing Gracie Cochrane",
      "source": "IMDb",
-     "url": "https://www.imdb.com/news/ni66166584/?ref_=nmnw_art_perm"
+     "url": "https://www.imdb.com/news/ni66171571/?ref_=nwc_art_perm"
     },
     {
-     "title": "\"To Grow Organic is Hard and Expensive\" : In 2007, Sandra Bullock Bought a $2.72 Million Ranch. She Turned It Into an Organic Avocado Farm",
-     "source": "graziamagazine.com",
-     "url": "https://graziamagazine.com/us/articles/to-grow-organic-is-hard-and-expensive-in-2007-sandra-bullock-bought-a-2-72-million-ranch-she-turned-it-into-an-organic-avocado-farm-ga1/"
+     "title": "HBO's 'Harry Potter' recast Ginny Weasley after one season. Here's what we know.",
+     "source": "Yahoo",
+     "url": "https://www.yahoo.com/entertainment/tv/article/hbos-harry-potter-recast-ginny-weasley-after-one-season-heres-what-we-know-103842287.html"
+    }
+   ],
+   "geo": "AU"
+  },
+  {
+   "query": "christian horner",
+   "approx_traffic": "200+",
+   "started": "Wed, 30 Dec 2026 14:40:00 -0800",
+   "news": [
+    {
+     "title": "F1: Christian Horner in the running to be Ferrari team boss",
+     "source": "BBC",
+     "url": "https://www.bbc.com/sport/formula1/articles/cqd00j2734pxo"
+    },
+    {
+     "title": "Christian Horner to Ferrari? What we know, obstacles and the Lewis Hamilton factor",
+     "source": "ESPN",
+     "url": "https://www.espn.com.au/f1/story/_/id/50918407/christian-horner-ferrari-lewis-hamilton"
+    }
+   ],
+   "geo": "AU"
+  },
+  {
+   "query": "gucci owner",
+   "approx_traffic": "1000+",
+   "started": "Wed, 30 Dec 2026 14:30:00 -0800",
+   "news": [
+    {
+     "title": "Gucci bosses face backlash after leaked comments about 'milking' customers",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "url": "https://www.abc.net.au/news/2026-12-31/gucci-milking-customers-backlash/107546566"
+    },
+    {
+     "title": "CEO of Gucci’s owner apologises for saying big spenders were milked ‘like cows’",
+     "source": "SMH.com.au",
+     "url": "https://www.smh.com.au/business/companies/gucci-faces-backlash-after-executive-says-big-spenders-were-milked-like-cows-20261231-p61pfi.html"
+    }
+   ],
+   "geo": "AU"
+  },
+  {
+   "query": "pedro pascal",
+   "approx_traffic": "100+",
+   "started": "Wed, 30 Dec 2026 14:20:00 -0800",
+   "news": [
+    {
+     "title": "Pedro Pascal Fires Back at ‘Haters’ Trolling Him Over Box Office Bomb: ‘I Haven’t Heard Anything About You, and I Don’t Think I Ever Will’",
+     "source": "Variety",
+     "url": "https://variety.com/2026/film/news/pedro-pascal-haters-movie-flop-behemoth-doomsday-1236986083/"
+    },
+    {
+     "title": "Pedro Pascal Fires Back at ‘Haters’ Mocking Behemoth! ’s Box Office Performance",
+     "source": "People.com",
+     "url": "https://people.com/pedro-pascal-fires-back-at-haters-mocking-behemoth-box-office-performance-12431770"
+    }
+   ],
+   "geo": "AU"
+  },
+  {
+   "query": "melissa gilbert",
+   "approx_traffic": "100+",
+   "started": "Wed, 30 Dec 2026 14:20:00 -0800",
+   "news": [
+    {
+     "title": "Melissa Gilbert Recalls Little House on the Prairie",
+     "source": "KarloBag.eu",
+     "url": "https://karlobag.eu/en/entertainment/melissa-gilbert-on-little-house-on-the-prairie-why-watching-old-episodes-feels-l-kck8c/"
+    },
+    {
+     "title": "More Than 40 Years Later, Melissa Gilbert Shares Why Watching ‘Little House on the Prairie’ Feels So ‘Strange’",
+     "source": "Parade Magazine",
+     "url": "https://parade.com/entertainment/more-than-40-years-later-melissa-gilbert-shares-why-watching-little-house-on-the-prairie-feels-so-strange"
+    }
+   ],
+   "geo": "AU"
+  },
+  {
+   "query": "2026 tesla model y sales",
+   "approx_traffic": "500+",
+   "started": "Wed, 30 Dec 2026 14:10:00 -0800",
+   "news": [
+    {
+     "title": "Why EV sales are up and won't go down",
+     "source": "The Canberra Times",
+     "url": "https://www.canberratimes.com.au/story/9415549/why-ev-sales-are-up-and-wont-go-down/"
+    },
+    {
+     "title": "How thousands of EV drivers could cut costs this summer",
+     "source": "Ecogeneration",
+     "url": "https://www.ecogeneration.com.au/how-thousands-of-ev-drivers-could-cut-costs-this-summer/"
+    }
+   ],
+   "geo": "AU"
+  },
+  {
+   "query": "country",
+   "approx_traffic": "200+",
+   "started": "Wed, 30 Dec 2026 14:10:00 -0800",
+   "news": [
+    {
+     "title": "Ranked: The Countries That Work the Longest Hours",
+     "source": "Visual Capitalist",
+     "url": "https://www.visualcapitalist.com/ranked-annual-working-hours-across-the-oecd/"
+    },
+    {
+     "title": "Ranked: The Countries That Work the Longest Hours",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/economy/articles/ranked-countries-longest-hours-110857487.html"
+    }
+   ],
+   "geo": "AU"
+  },
+  {
+   "query": "north carolina",
+   "approx_traffic": "200+",
+   "started": "Wed, 30 Dec 2026 14:10:00 -0800",
+   "news": [
+    {
+     "title": "NCDHHS: Child in Charlotte area tests positive for measles after international travel",
+     "source": "WRAL",
+     "url": "https://www.wral.com/lifestyles/health/charlotte-area-child-positive-measles-travel-international-december-2026/"
+    },
+    {
+     "title": "Measles case found in child marks 4th infection in Mecklenburg County",
+     "source": "WSOC TV",
+     "url": "https://www.wsoctv.com/news/local/measles-case-found-child-marks-4th-infection-mecklenburg-county/QNTANQ5BVNA23I3DWZWKUHIHN4/"
+    }
+   ],
+   "geo": "AU"
+  },
+  {
+   "query": "ferrari confirms f1 driver departures",
+   "approx_traffic": "200+",
+   "started": "Wed, 30 Dec 2026 14:00:00 -0800",
+   "news": [
+    {
+     "title": "Rafael Camara leaves Ferrari ahead of debut F1 season with Haas",
+     "source": "RacingNews365",
+     "url": "https://racingnews365.com/rafael-camara-leaves-ferrari-ahead-of-debut-f1-season-with-haas"
+    },
+    {
+     "title": "Dino Beganovic next in line at Ferrari? Rising star reveals new role",
+     "source": "PlanetF1",
+     "url": "https://www.planetf1.com/news/dino-beganovic-ferrari-reserve-driver"
     }
    ],
    "geo": "AU"
@@ -2323,223 +2341,223 @@
  ],
  "hackernews": [
   {
-   "id": "51114459",
-   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-   "points": 801,
-   "comments": 309,
-   "age_hours": 9.4,
-   "velocity": 84.8,
-   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-   "discussion": "https://news.ycombinator.com/item?id=51114459",
-   "new_since_last_run": false
+   "id": "51120999",
+   "title": "Ladybird is now available for Windows",
+   "points": 804,
+   "comments": 395,
+   "age_hours": 6.4,
+   "velocity": 126.4,
+   "url": "https://ladybird.org/posts/windows-alpha/",
+   "discussion": "https://news.ycombinator.com/item?id=51120999",
+   "new_since_last_run": true
   },
   {
-   "id": "51104011",
-   "title": "Unauthorized exfiltration from a testing environment",
-   "points": 1704,
-   "comments": 855,
-   "age_hours": 23.8,
-   "velocity": 71.5,
-   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-   "discussion": "https://news.ycombinator.com/item?id=51104011",
-   "new_since_last_run": false
+   "id": "51120884",
+   "title": "How LLMs work, an intuitive and visual guide",
+   "points": 607,
+   "comments": 126,
+   "age_hours": 6.6,
+   "velocity": 92.5,
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "discussion": "https://news.ycombinator.com/item?id=51120884",
+   "new_since_last_run": true
   },
   {
-   "id": "51109070",
-   "title": "A 26-year-old glibc bug that gives you root without a password",
-   "points": 1221,
-   "comments": 537,
-   "age_hours": 18.1,
-   "velocity": 67.6,
-   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-   "discussion": "https://news.ycombinator.com/item?id=51109070",
-   "new_since_last_run": false
+   "id": "51123718",
+   "title": "RSS is the best social media network/platform/protocol, here's why",
+   "points": 244,
+   "comments": 84,
+   "age_hours": 3.0,
+   "velocity": 81.5,
+   "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+   "discussion": "https://news.ycombinator.com/item?id=51123718",
+   "new_since_last_run": true
   },
   {
-   "id": "51106419",
-   "title": "Europe's Electricity, Live",
-   "points": 812,
-   "comments": 371,
-   "age_hours": 21.2,
-   "velocity": 38.4,
-   "url": "https://380kv.eu/",
-   "discussion": "https://news.ycombinator.com/item?id=51106419",
-   "new_since_last_run": false
+   "id": "51125217",
+   "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+   "points": 70,
+   "comments": 17,
+   "age_hours": 1.0,
+   "velocity": 67.8,
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+   "discussion": "https://news.ycombinator.com/item?id=51125217",
+   "new_since_last_run": true
   },
   {
-   "id": "51109767",
-   "title": "Ask HN: Best short but information dense books?",
-   "points": 662,
-   "comments": 445,
-   "age_hours": 17.3,
-   "velocity": 38.4,
-   "url": "",
-   "discussion": "https://news.ycombinator.com/item?id=51109767",
-   "new_since_last_run": false
+   "id": "51125003",
+   "title": "Cryptography's Main-Character-Syndrome Problem",
+   "points": 72,
+   "comments": 8,
+   "age_hours": 1.3,
+   "velocity": 56.4,
+   "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+   "discussion": "https://news.ycombinator.com/item?id=51125003",
+   "new_since_last_run": true
+  },
+  {
+   "id": "51119124",
+   "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+   "points": 488,
+   "comments": 265,
+   "age_hours": 8.9,
+   "velocity": 54.5,
+   "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+   "discussion": "https://news.ycombinator.com/item?id=51119124",
+   "new_since_last_run": true
+  },
+  {
+   "id": "51120843",
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "points": 328,
+   "comments": 111,
+   "age_hours": 6.6,
+   "velocity": 49.5,
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "discussion": "https://news.ycombinator.com/item?id=51120843",
+   "new_since_last_run": true
+  },
+  {
+   "id": "51121362",
+   "title": "Down the USB-C rabbit hole",
+   "points": 264,
+   "comments": 160,
+   "age_hours": 5.8,
+   "velocity": 45.2,
+   "url": "https://chuck.is/usb-c/",
+   "discussion": "https://news.ycombinator.com/item?id=51121362",
+   "new_since_last_run": true
+  },
+  {
+   "id": "51121469",
+   "title": "Withings' reverses banning GrapheneOS after pressure",
+   "points": 203,
+   "comments": 54,
+   "age_hours": 5.7,
+   "velocity": 35.6,
+   "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+   "discussion": "https://news.ycombinator.com/item?id=51121469",
+   "new_since_last_run": true
   },
   {
    "id": "51117176",
-   "title": "Show HN: Websites that closed for the holidays for security reasons",
-   "points": 117,
-   "comments": 77,
-   "age_hours": 3.5,
-   "velocity": 33.7,
+   "title": "A list of websites that are closed for the holidays",
+   "points": 359,
+   "comments": 212,
+   "age_hours": 12.6,
+   "velocity": 28.6,
    "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
    "discussion": "https://news.ycombinator.com/item?id=51117176",
+   "new_since_last_run": false
+  },
+  {
+   "id": "51123175",
+   "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+   "points": 71,
+   "comments": 49,
+   "age_hours": 3.6,
+   "velocity": 20.0,
+   "url": "https://massr.net/maths/two-synthetic-rh/",
+   "discussion": "https://news.ycombinator.com/item?id=51123175",
    "new_since_last_run": true
-  },
-  {
-   "id": "51105330",
-   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-   "points": 560,
-   "comments": 140,
-   "age_hours": 22.3,
-   "velocity": 25.1,
-   "url": "https://github.com/simeronAI/marlin",
-   "discussion": "https://news.ycombinator.com/item?id=51105330",
-   "new_since_last_run": false
-  },
-  {
-   "id": "51115249",
-   "title": "Beating Neural Nets with Code",
-   "points": 170,
-   "comments": 65,
-   "age_hours": 7.5,
-   "velocity": 22.6,
-   "url": "https://trinkle23897.github.io/beating-neural-nets/",
-   "discussion": "https://news.ycombinator.com/item?id=51115249",
-   "new_since_last_run": true
-  },
-  {
-   "id": "51111927",
-   "title": "Happy 17th Birthday to Krebsonsecurity.com",
-   "points": 318,
-   "comments": 26,
-   "age_hours": 14.5,
-   "velocity": 21.9,
-   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-   "discussion": "https://news.ycombinator.com/item?id=51111927",
-   "new_since_last_run": false
-  },
-  {
-   "id": "51115843",
-   "title": "A fast, formally verified, and trustworthy Wasm compiler",
-   "points": 115,
-   "comments": 40,
-   "age_hours": 6.2,
-   "velocity": 18.6,
-   "url": "https://arxiv.org/abs/2612.42643",
-   "discussion": "https://news.ycombinator.com/item?id=51115843",
-   "new_since_last_run": true
-  },
-  {
-   "id": "51106581",
-   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-   "points": 345,
-   "comments": 54,
-   "age_hours": 21.0,
-   "velocity": 16.4,
-   "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-   "discussion": "https://news.ycombinator.com/item?id=51106581",
-   "new_since_last_run": false
-  },
-  {
-   "id": "51109304",
-   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-   "points": 265,
-   "comments": 43,
-   "age_hours": 17.8,
-   "velocity": 14.9,
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-   "discussion": "https://news.ycombinator.com/item?id=51109304",
-   "new_since_last_run": false
-  },
-  {
-   "id": "51105149",
-   "title": "The next wave of software innovation will come from removing layers",
-   "points": 332,
-   "comments": 205,
-   "age_hours": 22.5,
-   "velocity": 14.7,
-   "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-   "discussion": "https://news.ycombinator.com/item?id=51105149",
-   "new_since_last_run": false
-  },
-  {
-   "id": "51106023",
-   "title": "Small, quirky, needy: building language models from scratch [video]",
-   "points": 283,
-   "comments": 38,
-   "age_hours": 21.6,
-   "velocity": 13.1,
-   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-   "discussion": "https://news.ycombinator.com/item?id=51106023",
-   "new_since_last_run": false
-  },
-  {
-   "id": "51110347",
-   "title": "String operations are evil",
-   "points": 214,
-   "comments": 108,
-   "age_hours": 16.6,
-   "velocity": 12.9,
-   "url": "https://boppreh.com/strings",
-   "discussion": "https://news.ycombinator.com/item?id=51110347",
-   "new_since_last_run": false
-  },
-  {
-   "id": "51108394",
-   "title": "We have forgotten that privacy is a means, not a goal [video]",
-   "points": 239,
-   "comments": 144,
-   "age_hours": 18.9,
-   "velocity": 12.7,
-   "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-   "discussion": "https://news.ycombinator.com/item?id=51108394",
-   "new_since_last_run": false
-  },
-  {
-   "id": "51108351",
-   "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
-   "points": 233,
-   "comments": 79,
-   "age_hours": 18.9,
-   "velocity": 12.3,
-   "url": "https://pentester.ca/blog/troomi",
-   "discussion": "https://news.ycombinator.com/item?id=51108351",
-   "new_since_last_run": false
   },
   {
    "id": "51090202",
    "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-   "points": 534,
-   "comments": 350,
-   "age_hours": 45.4,
-   "velocity": 11.8,
+   "points": 1067,
+   "comments": 715,
+   "age_hours": 54.5,
+   "velocity": 19.6,
    "url": "",
    "discussion": "https://news.ycombinator.com/item?id=51090202",
+   "new_since_last_run": false
+  },
+  {
+   "id": "51123381",
+   "title": "Terminal Graphics Kit",
+   "points": 62,
+   "comments": 31,
+   "age_hours": 3.3,
+   "velocity": 18.5,
+   "url": "https://www.tgk.dev/",
+   "discussion": "https://news.ycombinator.com/item?id=51123381",
    "new_since_last_run": true
   },
   {
-   "id": "51104864",
-   "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-   "points": 220,
-   "comments": 101,
-   "age_hours": 22.8,
-   "velocity": 9.6,
-   "url": "https://john-leitch.github.io/win31.html",
-   "discussion": "https://news.ycombinator.com/item?id=51104864",
+   "id": "51118740",
+   "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+   "points": 167,
+   "comments": 49,
+   "age_hours": 9.6,
+   "velocity": 17.4,
+   "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+   "discussion": "https://news.ycombinator.com/item?id=51118740",
    "new_since_last_run": true
   },
   {
-   "id": "51114644",
-   "title": "Beating Super Mario Bros. In Under 1 Minute",
-   "points": 77,
-   "comments": 40,
-   "age_hours": 9.0,
-   "velocity": 8.6,
-   "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
-   "discussion": "https://news.ycombinator.com/item?id=51114644",
+   "id": "51122670",
+   "title": "Ask HN: Which Linux distros are your favs?",
+   "points": 51,
+   "comments": 88,
+   "age_hours": 4.1,
+   "velocity": 12.3,
+   "url": "",
+   "discussion": "https://news.ycombinator.com/item?id=51122670",
+   "new_since_last_run": true
+  },
+  {
+   "id": "51119282",
+   "title": "Debunking the cats vs. snakes response time myth",
+   "points": 95,
+   "comments": 73,
+   "age_hours": 8.7,
+   "velocity": 10.9,
+   "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+   "discussion": "https://news.ycombinator.com/item?id=51119282",
+   "new_since_last_run": true
+  },
+  {
+   "id": "51115743",
+   "title": "Surging electricity investment is transforming life in the global south",
+   "points": 95,
+   "comments": 143,
+   "age_hours": 15.5,
+   "velocity": 6.1,
+   "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+   "discussion": "https://news.ycombinator.com/item?id=51115743",
+   "new_since_last_run": true
+  },
+  {
+   "id": "51077779",
+   "title": "A rare portrait of the newsroom on the night the Titanic sank",
+   "points": 162,
+   "comments": 109,
+   "age_hours": 74.8,
+   "velocity": 2.2,
+   "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+   "discussion": "https://news.ycombinator.com/item?id=51077779",
+   "new_since_last_run": true
+  },
+  {
+   "id": "51076195",
+   "title": "ARMing Java: digging into an obscure hardware JVM",
+   "points": 153,
+   "comments": 53,
+   "age_hours": 77.5,
+   "velocity": 2.0,
+   "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+   "discussion": "https://news.ycombinator.com/item?id=51076195",
+   "new_since_last_run": true
+  },
+  {
+   "id": "51097477",
+   "title": "Why you can't have more than 2,322,868 similarly‐named files in a Windows dir",
+   "points": 67,
+   "comments": 20,
+   "age_hours": 45.8,
+   "velocity": 1.5,
+   "url": "https://dreamstation.systems/personal/win83names.html",
+   "discussion": "https://news.ycombinator.com/item?id=51097477",
    "new_since_last_run": true
   }
  ],
@@ -2915,6 +2933,209 @@
  },
  "topics": [
   {
+   "topic": "chisnall darts",
+   "sources": [
+    "Google Trends (GB/CA/AU)",
+    "Wikipedia"
+   ],
+   "source_count": 2,
+   "heat": 7.9,
+   "fit": 0,
+   "fit_reasons": [],
+   "lifecycle": "rising",
+   "lifecycle_confidence": "medium",
+   "window_hint": "Still climbing. Best window to post is now, ideally within about 12-24h.",
+   "runs_seen": 3,
+   "age_hours": 17.2,
+   "heat_change": 3.31,
+   "signals": {
+    "google_trends_intl": {
+     "traffic": "2000+",
+     "geo": "GB"
+    },
+    "wikipedia": {
+     "views": 39292,
+     "growth_x": 4.54
+    }
+   },
+   "evidence": [
+    {
+     "source": "google_trends_intl",
+     "text": "chisnall darts",
+     "url": "https://www.bbc.co.uk/sport/darts/live/crwy478ggydlt"
+    },
+    {
+     "source": "wikipedia",
+     "text": "Ryan Joyce",
+     "url": "https://en.wikipedia.org/wiki/Ryan_Joyce"
+    },
+    {
+     "source": "google_trends_intl_news",
+     "text": "World Darts Championship 2027 LIVE: Luke Humphries vs Jermaine Wattimena - scores, results & updates",
+     "url": "https://www.bbc.co.uk/sport/darts/live/crwy478ggydlt"
+    },
+    {
+     "source": "google_trends_intl_news",
+     "text": "Ryan Joyce v Dave Chisnall World Darts Championship odds",
+     "url": "https://news.bet365.com/en-gb/article/ryan-joyce-v-dave-chisnall-world-darts-championship-odds/2026123014205951076"
+    }
+   ],
+   "risk_flags": []
+  },
+  {
+   "topic": "country",
+   "sources": [
+    "Google Trends (GB/CA/AU)",
+    "YouTube"
+   ],
+   "source_count": 2,
+   "heat": 7.25,
+   "fit": 0,
+   "fit_reasons": [],
+   "lifecycle": "emerging",
+   "lifecycle_confidence": "low",
+   "window_hint": "First sighting. Highest upside but unconfirmed: check it holds on the next scan before committing.",
+   "runs_seen": 1,
+   "age_hours": 0.0,
+   "heat_change": null,
+   "signals": {
+    "google_trends_intl": {
+     "traffic": "200+",
+     "geo": "AU"
+    },
+    "youtube": {
+     "views_per_hour": 89164
+    }
+   },
+   "evidence": [
+    {
+     "source": "google_trends_intl",
+     "text": "country",
+     "url": "https://www.visualcapitalist.com/ranked-annual-working-hours-across-the-oecd/"
+    },
+    {
+     "source": "youtube",
+     "text": "He Couldn't Even Show His Country's FLAG... 😱😔",
+     "url": "https://www.youtube.com/watch?v=pg8hbIWZ2vE"
+    },
+    {
+     "source": "google_trends_intl_news",
+     "text": "Ranked: The Countries That Work the Longest Hours",
+     "url": "https://www.visualcapitalist.com/ranked-annual-working-hours-across-the-oecd/"
+    }
+   ],
+   "risk_flags": []
+  },
+  {
+   "topic": "aston villa vs liverpool f.c. standings",
+   "sources": [
+    "Google Trends (US)",
+    "Google Trends (GB/CA/AU)"
+   ],
+   "source_count": 2,
+   "heat": 6.4,
+   "fit": 0,
+   "fit_reasons": [],
+   "lifecycle": "emerging",
+   "lifecycle_confidence": "low",
+   "window_hint": "First sighting. Highest upside but unconfirmed: check it holds on the next scan before committing.",
+   "runs_seen": 1,
+   "age_hours": 0.0,
+   "heat_change": null,
+   "signals": {
+    "google_trends": {
+     "traffic": "5000+"
+    },
+    "google_trends_intl": {
+     "traffic": "500+",
+     "geo": "CA"
+    }
+   },
+   "evidence": [
+    {
+     "source": "google_trends",
+     "text": "aston villa vs liverpool f.c. standings",
+     "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates"
+    },
+    {
+     "source": "google_trends_intl",
+     "text": "premier league top scorers this season",
+     "url": "https://www.mancity.com/news/mens/erling-haaland-premier-league-scoring-chart-63930851"
+    },
+    {
+     "source": "google_trends_intl",
+     "text": "premier league stats",
+     "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates"
+    },
+    {
+     "source": "google_trends_intl",
+     "text": "crystal palace f.c. vs afc bournemouth standings",
+     "url": "https://www.breakingnews.ie/soccer/liverpool-battle-back-to-hit-10-man-aston-villa-for-five-1347298649.html"
+    },
+    {
+     "source": "google_trends_intl_news",
+     "text": "Aston Villa v Liverpool: Premier League – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates"
+    },
+    {
+     "source": "google_trends_intl_news",
+     "text": "Team news: Confirmed Liverpool line-up v Aston Villa",
+     "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa"
+    }
+   ],
+   "risk_flags": []
+  },
+  {
+   "topic": "connor storrie",
+   "sources": [
+    "Google Trends (GB/CA/AU)"
+   ],
+   "source_count": 1,
+   "heat": 2.0,
+   "fit": 34,
+   "fit_reasons": [
+    "marvel"
+   ],
+   "lifecycle": "emerging",
+   "lifecycle_confidence": "low",
+   "window_hint": "First sighting. Highest upside but unconfirmed: check it holds on the next scan before committing.",
+   "runs_seen": 1,
+   "age_hours": 0.0,
+   "heat_change": null,
+   "signals": {
+    "google_trends_intl": {
+     "traffic": "100+",
+     "geo": "CA"
+    }
+   },
+   "evidence": [
+    {
+     "source": "google_trends_intl",
+     "text": "connor storrie",
+     "url": "https://www.polygon.com/marvels-ghost-rider-reboot-officialy-casts-its-villain/"
+    },
+    {
+     "source": "google_trends_intl_news",
+     "text": "Marvel's Ghost Rider reboot officialy casts its villain",
+     "url": "https://www.polygon.com/marvels-ghost-rider-reboot-officialy-casts-its-villain/"
+    },
+    {
+     "source": "google_trends_intl_news",
+     "text": "Ghost Rider Casting Update Reveals Big Plot Point for Ryan Gosling MCU Movie",
+     "url": "https://www.superherohype.com/movies/721474-ghost-rider-casting-update-love-interest-ryan-gosling-mcu-movie"
+    }
+   ],
+   "risk_flags": [],
+   "saturation": {
+    "label": "active",
+    "shorts_48h": 25,
+    "shorts_over_10k": 1,
+    "top_views": 23685,
+    "median_views": 727,
+    "meaning": "Some coverage. You need a distinct angle."
+   }
+  },
+  {
    "topic": "National Payments Corporation of India",
    "sources": [
     "Wikipedia"
@@ -2924,10 +3145,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -2942,15 +3163,7 @@
      "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India"
     }
    ],
-   "risk_flags": [],
-   "saturation": {
-    "label": "contested",
-    "shorts_48h": 25,
-    "shorts_over_10k": 4,
-    "top_views": 253988,
-    "median_views": 1229,
-    "meaning": "Several videos already above 10K. Only with a strong twist."
-   }
+   "risk_flags": []
   },
   {
    "topic": "Eve Brenner",
@@ -2962,10 +3175,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -2980,15 +3193,7 @@
      "url": "https://en.wikipedia.org/wiki/Eve_Brenner"
     }
    ],
-   "risk_flags": [],
-   "saturation": {
-    "label": "active",
-    "shorts_48h": 25,
-    "shorts_over_10k": 0,
-    "top_views": 2537,
-    "median_views": 1032,
-    "meaning": "Some coverage. You need a distinct angle."
-   }
+   "risk_flags": []
   },
   {
    "topic": "Mazzy Star",
@@ -3000,10 +3205,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3018,15 +3223,7 @@
      "url": "https://en.wikipedia.org/wiki/Mazzy_Star"
     }
    ],
-   "risk_flags": [],
-   "saturation": {
-    "label": "active",
-    "shorts_48h": 25,
-    "shorts_over_10k": 2,
-    "top_views": 48988,
-    "median_views": 1644,
-    "meaning": "Some coverage. You need a distinct angle."
-   }
+   "risk_flags": []
   },
   {
    "topic": "Kendra Scott",
@@ -3040,8 +3237,8 @@
    "lifecycle": "peaking",
    "lifecycle_confidence": "high",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 7,
-   "age_hours": 31.2,
+   "runs_seen": 8,
+   "age_hours": 40.3,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3059,48 +3256,6 @@
    "risk_flags": []
   },
   {
-   "topic": "90 million lottery winner canada",
-   "sources": [
-    "Google Trends (GB/CA/AU)"
-   ],
-   "source_count": 1,
-   "heat": 4.7,
-   "fit": 0,
-   "fit_reasons": [],
-   "lifecycle": "emerging",
-   "lifecycle_confidence": "low",
-   "window_hint": "First sighting. Highest upside but unconfirmed: check it holds on the next scan before committing.",
-   "runs_seen": 1,
-   "age_hours": 0.0,
-   "heat_change": null,
-   "signals": {
-    "google_trends_intl": {
-     "traffic": "50000+",
-     "geo": "CA"
-    }
-   },
-   "evidence": [
-    {
-     "source": "google_trends_intl",
-     "text": "90 million lottery winner canada",
-     "url": "https://globalnews.ca/news/12208955/lottomax-jackpot-ontario/"
-    },
-    {
-     "source": "google_trends_intl_news",
-     "text": "Lotto Max jackpot climbs to $90M for second time in history",
-     "url": "https://globalnews.ca/news/12208955/lottomax-jackpot-ontario/"
-    },
-    {
-     "source": "google_trends_intl_news",
-     "text": "One ticket wins $90 million lottery jackpot in Canada just days before 2027",
-     "url": "https://www.insauga.com/one-ticket-wins-90-million-lottery-jackpot-in-canada-just-days-before-2027/"
-    }
-   ],
-   "risk_flags": [
-    "gambling"
-   ]
-  },
-  {
    "topic": "Hope Sandoval",
    "sources": [
     "Wikipedia"
@@ -3110,10 +3265,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3140,10 +3295,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3170,10 +3325,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "fading",
-   "lifecycle_confidence": "medium",
+   "lifecycle_confidence": "high",
    "window_hint": "Past its peak. Skip unless the idea is evergreen.",
-   "runs_seen": 4,
-   "age_hours": 19.2,
+   "runs_seen": 6,
+   "age_hours": 28.3,
    "heat_change": -0.04,
    "signals": {
     "wikipedia": {
@@ -3200,10 +3355,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3230,10 +3385,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3260,10 +3415,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "fading",
-   "lifecycle_confidence": "medium",
+   "lifecycle_confidence": "high",
    "window_hint": "Past its peak. Skip unless the idea is evergreen.",
-   "runs_seen": 4,
-   "age_hours": 19.2,
+   "runs_seen": 6,
+   "age_hours": 28.3,
    "heat_change": -0.04,
    "signals": {
     "wikipedia": {
@@ -3290,10 +3445,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3322,8 +3477,8 @@
    "lifecycle": "fading",
    "lifecycle_confidence": "high",
    "window_hint": "Past its peak. Skip unless the idea is evergreen.",
-   "runs_seen": 21,
-   "age_hours": 100.3,
+   "runs_seen": 23,
+   "age_hours": 109.4,
    "heat_change": -0.31,
    "signals": {
     "wikipedia": {
@@ -3350,10 +3505,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3380,10 +3535,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3401,36 +3556,6 @@
    "risk_flags": []
   },
   {
-   "topic": "Ryan Joyce",
-   "sources": [
-    "Wikipedia"
-   ],
-   "source_count": 1,
-   "heat": 4.59,
-   "fit": 0,
-   "fit_reasons": [],
-   "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
-   "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
-   "heat_change": 0.0,
-   "signals": {
-    "wikipedia": {
-     "views": 39292,
-     "growth_x": 4.54
-    }
-   },
-   "evidence": [
-    {
-     "source": "wikipedia",
-     "text": "Ryan Joyce",
-     "url": "https://en.wikipedia.org/wiki/Ryan_Joyce"
-    }
-   ],
-   "risk_flags": []
-  },
-  {
    "topic": "TamilRockers",
    "sources": [
     "Wikipedia"
@@ -3440,10 +3565,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3470,10 +3595,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3500,10 +3625,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3530,10 +3655,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3560,10 +3685,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3590,10 +3715,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3620,10 +3745,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3650,10 +3775,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3680,10 +3805,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3710,10 +3835,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3740,10 +3865,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3770,10 +3895,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3800,10 +3925,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3830,10 +3955,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3860,10 +3985,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3890,10 +4015,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3920,10 +4045,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -3952,8 +4077,8 @@
    "lifecycle": "fading",
    "lifecycle_confidence": "high",
    "window_hint": "Past its peak. Skip unless the idea is evergreen.",
-   "runs_seen": 21,
-   "age_hours": 100.3,
+   "runs_seen": 23,
+   "age_hours": 109.4,
    "heat_change": -0.31,
    "signals": {
     "wikipedia": {
@@ -3980,10 +4105,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -4010,10 +4135,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -4040,10 +4165,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -4070,10 +4195,10 @@
    "fit": 0,
    "fit_reasons": [],
    "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
+   "lifecycle_confidence": "medium",
    "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
+   "runs_seen": 3,
+   "age_hours": 17.2,
    "heat_change": 0.0,
    "signals": {
     "wikipedia": {
@@ -4089,95 +4214,10 @@
     }
    ],
    "risk_flags": []
-  },
-  {
-   "topic": "rabby nzingoula",
-   "sources": [
-    "Google Trends (GB/CA/AU)"
-   ],
-   "source_count": 1,
-   "heat": 4.3,
-   "fit": 0,
-   "fit_reasons": [],
-   "lifecycle": "emerging",
-   "lifecycle_confidence": "low",
-   "window_hint": "First sighting. Highest upside but unconfirmed: check it holds on the next scan before committing.",
-   "runs_seen": 1,
-   "age_hours": 0.0,
-   "heat_change": null,
-   "signals": {
-    "google_trends_intl": {
-     "traffic": "20000+",
-     "geo": "GB"
-    }
-   },
-   "evidence": [
-    {
-     "source": "google_trends_intl",
-     "text": "rabby nzingoula",
-     "url": "https://www.wba.co.uk/news/football-association-statement-rabby-nzingoula"
-    },
-    {
-     "source": "google_trends_intl",
-     "text": "west bromwich albion f.c.",
-     "url": "https://www.wba.co.uk/news/james-morrison-we-didnt-learn-our-mistakes-got-heavily-punished"
-    },
-    {
-     "source": "google_trends_intl_news",
-     "text": "Football Association Statement | Rabby Nzingoula",
-     "url": "https://www.wba.co.uk/news/football-association-statement-rabby-nzingoula"
-    },
-    {
-     "source": "google_trends_intl_news",
-     "text": "Rabby Nzingoula: West Bromwich Albion midfielder charged by FA after sending-off at Lincoln City",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cwg77074rznno"
-    },
-    {
-     "source": "google_trends_intl_news",
-     "text": "James Morrison | We didn't learn from our mistakes & got heavily punished",
-     "url": "https://www.wba.co.uk/news/james-morrison-we-didnt-learn-our-mistakes-got-heavily-punished"
-    },
-    {
-     "source": "google_trends_intl_news",
-     "text": "West Brom 0-6 Preston: 'Almost complete performance,' says PNE boss",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cwg770x37ez5o"
-    }
-   ],
-   "risk_flags": []
-  },
-  {
-   "topic": "Paul Collingwood",
-   "sources": [
-    "Wikipedia"
-   ],
-   "source_count": 1,
-   "heat": 4.3,
-   "fit": 0,
-   "fit_reasons": [],
-   "lifecycle": "peaking",
-   "lifecycle_confidence": "low",
-   "window_hint": "At or near the top. Only worth it with a fresh angle; the crowd is arriving.",
-   "runs_seen": 2,
-   "age_hours": 8.1,
-   "heat_change": 0.0,
-   "signals": {
-    "wikipedia": {
-     "views": 20154,
-     "growth_x": 2.33
-    }
-   },
-   "evidence": [
-    {
-     "source": "wikipedia",
-     "text": "Paul Collingwood",
-     "url": "https://en.wikipedia.org/wiki/Paul_Collingwood"
-    }
-   ],
-   "risk_flags": []
   }
  ],
  "topic_meta": {
-  "history_depth_hours": 885.5,
+  "history_depth_hours": 894.6,
   "typical_lifetime_hours": 15.1,
   "note": "Lifecycle needs history: until a topic has been seen on 3+ scans its stage is a first guess.",
   "saturation": "ok"
@@ -4187,65 +4227,65 @@
    {
     "handle": "kuzamoves",
     "platform": "youtube",
-    "followers": 83200,
+    "followers": 83300,
     "reels_sampled": 40,
-    "median_views": 79926,
-    "outliers": 12
+    "median_views": 84075,
+    "outliers": 13
    },
    {
     "handle": "mrwooper_minecraft",
     "platform": "youtube",
     "followers": 183000,
     "reels_sampled": 40,
-    "median_views": 479280,
+    "median_views": 479332,
     "outliers": 3
    },
    {
     "handle": "yapmaps",
     "platform": "youtube",
-    "followers": 20300,
+    "followers": 20500,
     "reels_sampled": 40,
-    "median_views": 82885,
+    "median_views": 83352,
     "outliers": 11
    },
    {
     "handle": "hisclipps",
     "platform": "youtube",
-    "followers": 58100,
+    "followers": 58200,
     "reels_sampled": 40,
-    "median_views": 545754,
+    "median_views": 538772,
     "outliers": 8
    },
    {
     "handle": "geospacez",
     "platform": "youtube",
-    "followers": 30800,
+    "followers": 31000,
     "reels_sampled": 40,
-    "median_views": 167070,
-    "outliers": 6
+    "median_views": 168192,
+    "outliers": 7
    },
    {
     "handle": "darkexplain-yt",
     "platform": "youtube",
     "followers": 27800,
     "reels_sampled": 40,
-    "median_views": 41274,
+    "median_views": 41300,
     "outliers": 9
    },
    {
     "handle": "profetierra",
     "platform": "youtube",
-    "followers": 189000,
+    "followers": 190000,
     "reels_sampled": 35,
-    "median_views": 279247,
+    "median_views": 279876,
     "outliers": 9
    },
    {
     "handle": "omduckked",
     "platform": "youtube",
-    "followers": 628000,
+    "followers": 629000,
     "reels_sampled": 20,
-    "median_views": 943260,
+    "median_views": 944405,
     "outliers": 2
    },
    {
@@ -4253,7 +4293,7 @@
     "platform": "youtube",
     "followers": 1050000,
     "reels_sampled": 39,
-    "median_views": 1320049,
+    "median_views": 1321872,
     "outliers": 0
    },
    {
@@ -4261,32 +4301,18 @@
     "platform": "youtube",
     "followers": 758,
     "reels_sampled": 40,
-    "median_views": 31826,
-    "outliers": 3
+    "median_views": 32456,
+    "outliers": 2
    }
   ],
   "outlier_rule": ">= 3.0x the account's own median and >= 5000 views",
   "scraped_at": null,
   "outliers": [
    {
-    "account": "kuzamoves",
-    "id": "ZpRbuoPfg4k",
-    "date": "2026-12-07",
-    "views": 2904037,
-    "outlier_x": 36.3,
-    "hook": "Lucia Is Smarter Than You Think! 😭🧠",
-    "hashtags": [],
-    "likes": 73271,
-    "comments": 371,
-    "views_per_follower": 34.9,
-    "platform": "youtube",
-    "url": "https://www.youtube.com/watch?v=ZpRbuoPfg4k"
-   },
-   {
     "account": "darkexplain-yt",
     "id": "wls9nP1Eu1w",
     "date": "2026-11-27",
-    "views": 1495125,
+    "views": 1495495,
     "outlier_x": 36.2,
     "hook": "JUPITER vs STEPHENSON 2-18 vs TON 618! 💀 / Size Comparison #space #jupiter #ton618 #universe #earth",
     "hashtags": [
@@ -4296,25 +4322,39 @@
      "#ton618",
      "#universe"
     ],
-    "likes": 15204,
+    "likes": 15206,
     "comments": 427,
     "views_per_follower": 53.8,
     "platform": "youtube",
     "url": "https://www.youtube.com/watch?v=wls9nP1Eu1w"
    },
    {
+    "account": "kuzamoves",
+    "id": "ZpRbuoPfg4k",
+    "date": "2026-12-07",
+    "views": 2904640,
+    "outlier_x": 34.5,
+    "hook": "Lucia Is Smarter Than You Think! 😭🧠",
+    "hashtags": [],
+    "likes": 73275,
+    "comments": 371,
+    "views_per_follower": 34.9,
+    "platform": "youtube",
+    "url": "https://www.youtube.com/watch?v=ZpRbuoPfg4k"
+   },
+   {
     "account": "hisclipps",
     "id": "le4IA3U9178",
     "date": "2026-12-10",
-    "views": 18381265,
-    "outlier_x": 33.7,
+    "views": 18438686,
+    "outlier_x": 34.2,
     "hook": "What If You Built A Horse With A Horn!? 😳🦄",
     "hashtags": [
      "#shorts"
     ],
-    "likes": 370159,
-    "comments": 1766,
-    "views_per_follower": 316.4,
+    "likes": 371030,
+    "comments": 1774,
+    "views_per_follower": 316.8,
     "platform": "youtube",
     "url": "https://www.youtube.com/watch?v=le4IA3U9178"
    },
@@ -4322,13 +4362,13 @@
     "account": "kuzamoves",
     "id": "m_GvekmYj78",
     "date": "2026-12-09",
-    "views": 2423255,
-    "outlier_x": 30.3,
+    "views": 2430598,
+    "outlier_x": 28.9,
     "hook": "Never Wear Cheap Clothes in GTA 6 💀",
     "hashtags": [],
-    "likes": 52956,
-    "comments": 299,
-    "views_per_follower": 29.1,
+    "likes": 53277,
+    "comments": 302,
+    "views_per_follower": 29.2,
     "platform": "youtube",
     "url": "https://www.youtube.com/watch?v=m_GvekmYj78"
    },
@@ -4336,35 +4376,21 @@
     "account": "kuzamoves",
     "id": "qHksduxYeE4",
     "date": "2026-12-10",
-    "views": 2325823,
-    "outlier_x": 29.1,
+    "views": 2325965,
+    "outlier_x": 27.7,
     "hook": "What Happens If Lucia Never Sleeps 😳",
     "hashtags": [],
     "likes": 43107,
     "comments": 183,
-    "views_per_follower": 28.0,
+    "views_per_follower": 27.9,
     "platform": "youtube",
     "url": "https://www.youtube.com/watch?v=qHksduxYeE4"
-   },
-   {
-    "account": "kuzamoves",
-    "id": "jLFi21nXHmA",
-    "date": "2026-12-08",
-    "views": 1998464,
-    "outlier_x": 25.0,
-    "hook": "Nicole Was Never Supposed to Die 💀",
-    "hashtags": [],
-    "likes": 65749,
-    "comments": 738,
-    "views_per_follower": 24.0,
-    "platform": "youtube",
-    "url": "https://www.youtube.com/watch?v=jLFi21nXHmA"
    },
    {
     "account": "darkexplain-yt",
     "id": "kHwgEnZX5LY",
     "date": "2026-11-28",
-    "views": 1007470,
+    "views": 1008307,
     "outlier_x": 24.4,
     "hook": "HE JUMPED FROM THE EDGE OF SPACE! 🚀 #space #felix #jump #spaceedge #universe #facts",
     "hashtags": [
@@ -4375,9 +4401,9 @@
      "#spaceedge",
      "#universe"
     ],
-    "likes": 12515,
+    "likes": 12526,
     "comments": 188,
-    "views_per_follower": 36.2,
+    "views_per_follower": 36.3,
     "platform": "youtube",
     "url": "https://www.youtube.com/watch?v=kHwgEnZX5LY"
    },
@@ -4385,8 +4411,8 @@
     "account": "yapmaps",
     "id": "_MnUhdWzYUY",
     "date": "2026-12-24",
-    "views": 1991135,
-    "outlier_x": 24.0,
+    "views": 2008843,
+    "outlier_x": 24.1,
     "hook": "What if Fortnite never had a storm?",
     "hashtags": [
      "#fortnite",
@@ -4397,18 +4423,32 @@
      "#shorts",
      "#yapmaps"
     ],
-    "likes": 26633,
-    "comments": 193,
-    "views_per_follower": 98.1,
+    "likes": 26847,
+    "comments": 194,
+    "views_per_follower": 98.0,
     "platform": "youtube",
     "url": "https://www.youtube.com/watch?v=_MnUhdWzYUY"
+   },
+   {
+    "account": "kuzamoves",
+    "id": "jLFi21nXHmA",
+    "date": "2026-12-08",
+    "views": 1998773,
+    "outlier_x": 23.8,
+    "hook": "Nicole Was Never Supposed to Die 💀",
+    "hashtags": [],
+    "likes": 65751,
+    "comments": 738,
+    "views_per_follower": 24.0,
+    "platform": "youtube",
+    "url": "https://www.youtube.com/watch?v=jLFi21nXHmA"
    },
    {
     "account": "yapmaps",
     "id": "JV2UtdywWwo",
     "date": "2026-12-24",
-    "views": 1737960,
-    "outlier_x": 21.0,
+    "views": 1819533,
+    "outlier_x": 21.8,
     "hook": "What if a Fortnite match lasted forever?",
     "hashtags": [
      "#fortnite",
@@ -4419,9 +4459,9 @@
      "#shorts",
      "#yapmaps"
     ],
-    "likes": 27946,
-    "comments": 128,
-    "views_per_follower": 85.6,
+    "likes": 28859,
+    "comments": 134,
+    "views_per_follower": 88.8,
     "platform": "youtube",
     "url": "https://www.youtube.com/watch?v=JV2UtdywWwo"
    },
@@ -4429,16 +4469,16 @@
     "account": "geospacez",
     "id": "J7ObeDvESr0",
     "date": "2026-12-14",
-    "views": 2819788,
-    "outlier_x": 16.9,
+    "views": 2862470,
+    "outlier_x": 17.0,
     "hook": "Brazil Is So Huge That 15 Countries Can Fit Inside It! 😱🇧🇷 #shorts #shortvideo",
     "hashtags": [
      "#shorts",
      "#shortvideo"
     ],
     "likes": 0,
-    "comments": 87,
-    "views_per_follower": 91.6,
+    "comments": 88,
+    "views_per_follower": 92.3,
     "platform": "youtube",
     "url": "https://www.youtube.com/watch?v=J7ObeDvESr0"
    },
@@ -4446,11 +4486,11 @@
     "account": "kuzamoves",
     "id": "0-2Ez8m1OvE",
     "date": "2026-12-13",
-    "views": 1332078,
-    "outlier_x": 16.7,
+    "views": 1332108,
+    "outlier_x": 15.8,
     "hook": "What Happens If You Bring an Alligator Into the City 🐊💀",
     "hashtags": [],
-    "likes": 15241,
+    "likes": 15242,
     "comments": 82,
     "views_per_follower": 16.0,
     "platform": "youtube",
@@ -4460,13 +4500,13 @@
     "account": "kuzamoves",
     "id": "Grtm0lQghAA",
     "date": "2026-12-12",
-    "views": 1277048,
-    "outlier_x": 16.0,
+    "views": 1290319,
+    "outlier_x": 15.3,
     "hook": "Bro Got Caught in 4K 📸💀",
     "hashtags": [],
-    "likes": 24664,
-    "comments": 125,
-    "views_per_follower": 15.3,
+    "likes": 25007,
+    "comments": 127,
+    "views_per_follower": 15.5,
     "platform": "youtube",
     "url": "https://www.youtube.com/watch?v=Grtm0lQghAA"
    },
@@ -4474,12 +4514,12 @@
     "account": "kuzamoves",
     "id": "5m2vmWTQ_R4",
     "date": "2026-12-22",
-    "views": 1115000,
-    "outlier_x": 14.0,
+    "views": 1119669,
+    "outlier_x": 13.3,
     "hook": "Did Shang Chi Secretly Save Magneto & Namor! 🌀",
     "hashtags": [],
-    "likes": 26578,
-    "comments": 322,
+    "likes": 26674,
+    "comments": 324,
     "views_per_follower": 13.4,
     "platform": "youtube",
     "url": "https://www.youtube.com/watch?v=5m2vmWTQ_R4"
@@ -4488,7 +4528,7 @@
     "account": "darkexplain-yt",
     "id": "3MoBIND140o",
     "date": "2026-11-25",
-    "views": 505132,
+    "views": 505190,
     "outlier_x": 12.2,
     "hook": "EARTH vs STEPHENSON 2-18 vs TON 618! 🤯 Cosmic Size Comparison #space #earth #blackholes",
     "hashtags": [
@@ -4496,7 +4536,7 @@
      "#earth",
      "#space"
     ],
-    "likes": 4414,
+    "likes": 4416,
     "comments": 130,
     "views_per_follower": 18.2,
     "platform": "youtube",
@@ -4506,23 +4546,39 @@
     "account": "hisclipps",
     "id": "pJdClOb_LR4",
     "date": "2026-12-11",
-    "views": 6014710,
-    "outlier_x": 11.0,
+    "views": 6016283,
+    "outlier_x": 11.2,
     "hook": "What If You Built A Fox With Nine Tails!? 😳🦊",
     "hashtags": [
      "#shorts"
     ],
-    "likes": 121873,
+    "likes": 121887,
     "comments": 1474,
-    "views_per_follower": 103.5,
+    "views_per_follower": 103.4,
     "platform": "youtube",
     "url": "https://www.youtube.com/watch?v=pJdClOb_LR4"
+   },
+   {
+    "account": "hisclipps",
+    "id": "K7FyNlWriMY",
+    "date": "2026-12-12",
+    "views": 5509501,
+    "outlier_x": 10.2,
+    "hook": "What If You Built A Lizard That Breathes Blue Fire!? 😳🦎",
+    "hashtags": [
+     "#shorts"
+    ],
+    "likes": 112978,
+    "comments": 2756,
+    "views_per_follower": 94.7,
+    "platform": "youtube",
+    "url": "https://www.youtube.com/watch?v=K7FyNlWriMY"
    },
    {
     "account": "darkexplain-yt",
     "id": "KXz4WZNHtdg",
     "date": "2026-11-29",
-    "views": 419374,
+    "views": 419895,
     "outlier_x": 10.2,
     "hook": "THE ASTEROID THAT WIPED OUT THE DINOSAURS! ☄️🌍 #animals #dinosaur #chicxulub #astroid #extinction",
     "hashtags": [
@@ -4532,34 +4588,18 @@
      "#dinosaur",
      "#extinction"
     ],
-    "likes": 6837,
+    "likes": 6845,
     "comments": 272,
     "views_per_follower": 15.1,
     "platform": "youtube",
     "url": "https://www.youtube.com/watch?v=KXz4WZNHtdg"
    },
    {
-    "account": "hisclipps",
-    "id": "K7FyNlWriMY",
-    "date": "2026-12-12",
-    "views": 5508897,
-    "outlier_x": 10.1,
-    "hook": "What If You Built A Lizard That Breathes Blue Fire!? 😳🦎",
-    "hashtags": [
-     "#shorts"
-    ],
-    "likes": 112975,
-    "comments": 2756,
-    "views_per_follower": 94.8,
-    "platform": "youtube",
-    "url": "https://www.youtube.com/watch?v=K7FyNlWriMY"
-   },
-   {
     "account": "yapmaps",
     "id": "b4MqKaH3RcY",
     "date": "2026-12-16",
-    "views": 827131,
-    "outlier_x": 10.0,
+    "views": 827706,
+    "outlier_x": 9.9,
     "hook": "What if Fortnite paid you to die?",
     "hashtags": [
      "#boxfights",
@@ -4570,9 +4610,9 @@
      "#shorts",
      "#yapmaps"
     ],
-    "likes": 9813,
+    "likes": 9819,
     "comments": 89,
-    "views_per_follower": 40.7,
+    "views_per_follower": 40.4,
     "platform": "youtube",
     "url": "https://www.youtube.com/watch?v=b4MqKaH3RcY"
    },
@@ -4580,7 +4620,7 @@
     "account": "yapmaps",
     "id": "tYEsJ4QQJcU",
     "date": "2026-12-21",
-    "views": 782890,
+    "views": 783706,
     "outlier_x": 9.4,
     "hook": "What would happen if you could build in real life?",
     "hashtags": [
@@ -4592,9 +4632,9 @@
      "#yapmaps",
      "#zonewars"
     ],
-    "likes": 5903,
+    "likes": 5911,
     "comments": 79,
-    "views_per_follower": 38.6,
+    "views_per_follower": 38.2,
     "platform": "youtube",
     "url": "https://www.youtube.com/watch?v=tYEsJ4QQJcU"
    },
@@ -4602,7 +4642,7 @@
     "account": "darkexplain-yt",
     "id": "AsdMJEtUOFI",
     "date": "2026-11-26",
-    "views": 343964,
+    "views": 344034,
     "outlier_x": 8.3,
     "hook": "SUN vs STEPHENSON 2-18 vs PHOENIX A! 🤯 | Cosmic Monsters Compared! #sun #space #blackhole #size",
     "hashtags": [
@@ -4611,7 +4651,7 @@
      "#space",
      "#sun"
     ],
-    "likes": 5006,
+    "likes": 5009,
     "comments": 273,
     "views_per_follower": 12.4,
     "platform": "youtube",
@@ -4621,7 +4661,7 @@
     "account": "omduckked",
     "id": "Po2UhZnnLgw",
     "date": "2026-11-25",
-    "views": 7587376,
+    "views": 7593274,
     "outlier_x": 8.0,
     "hook": "PENJAGA GORILLA STEAL AN EGG PINDAH KE GAME LAIN?! 💀",
     "hashtags": [
@@ -4630,31 +4670,17 @@
      "#stealanegg",
      "#throwfoodforanimals"
     ],
-    "likes": 38891,
+    "likes": 38893,
     "comments": 78,
     "views_per_follower": 12.1,
     "platform": "youtube",
     "url": "https://www.youtube.com/watch?v=Po2UhZnnLgw"
    },
    {
-    "account": "kuzamoves",
-    "id": "vMeyurnkqCY",
-    "date": "2026-12-10",
-    "views": 630991,
-    "outlier_x": 7.9,
-    "hook": "Jason Literally Turns Into a Frog 😭🐸",
-    "hashtags": [],
-    "likes": 9326,
-    "comments": 90,
-    "views_per_follower": 7.6,
-    "platform": "youtube",
-    "url": "https://www.youtube.com/watch?v=vMeyurnkqCY"
-   },
-   {
     "account": "yapmaps",
     "id": "fJ_JKduJ3k0",
     "date": "2026-12-25",
-    "views": 638403,
+    "views": 639369,
     "outlier_x": 7.7,
     "hook": "What if a game of Pillars never ended?",
     "hashtags": [
@@ -4666,17 +4692,31 @@
      "#shorts",
      "#yapmaps"
     ],
-    "likes": 8689,
+    "likes": 8697,
     "comments": 61,
-    "views_per_follower": 31.4,
+    "views_per_follower": 31.2,
     "platform": "youtube",
     "url": "https://www.youtube.com/watch?v=fJ_JKduJ3k0"
+   },
+   {
+    "account": "kuzamoves",
+    "id": "vMeyurnkqCY",
+    "date": "2026-12-10",
+    "views": 631039,
+    "outlier_x": 7.5,
+    "hook": "Jason Literally Turns Into a Frog 😭🐸",
+    "hashtags": [],
+    "likes": 9326,
+    "comments": 90,
+    "views_per_follower": 7.6,
+    "platform": "youtube",
+    "url": "https://www.youtube.com/watch?v=vMeyurnkqCY"
    },
    {
     "account": "yapmaps",
     "id": "NXroRZVVBv4",
     "date": "2026-12-17",
-    "views": 599122,
+    "views": 599188,
     "outlier_x": 7.2,
     "hook": "When your duo says 'one more game' at 2 AM",
     "hashtags": [
@@ -4688,9 +4728,9 @@
      "#shorts",
      "#yapmaps"
     ],
-    "likes": 7965,
+    "likes": 7968,
     "comments": 96,
-    "views_per_follower": 29.5,
+    "views_per_follower": 29.2,
     "platform": "youtube",
     "url": "https://www.youtube.com/watch?v=NXroRZVVBv4"
    },
@@ -4698,15 +4738,15 @@
     "account": "hisclipps",
     "id": "Z4Ts8K0ryP8",
     "date": "2026-12-10",
-    "views": 3805096,
-    "outlier_x": 7.0,
+    "views": 3805478,
+    "outlier_x": 7.1,
     "hook": "What If You Built A Skinwalker That Copies Voices!? 😳🗣️",
     "hashtags": [
      "#shorts"
     ],
-    "likes": 80924,
+    "likes": 80922,
     "comments": 844,
-    "views_per_follower": 65.5,
+    "views_per_follower": 65.4,
     "platform": "youtube",
     "url": "https://www.youtube.com/watch?v=Z4Ts8K0ryP8"
    }
@@ -4714,12 +4754,12 @@
   "traits_in_outliers": {
    "what_if": {
     "in_outliers": 15,
-    "in_all_reels": 68,
-    "outlier_share_pct": 22
+    "in_all_reels": 70,
+    "outlier_share_pct": 21
    },
    "question_in_hook": {
     "in_outliers": 26,
-    "in_all_reels": 136,
+    "in_all_reels": 138,
     "outlier_share_pct": 19
    }
   },
@@ -4741,11 +4781,11 @@
     "n": 9
    },
    {
-    "tag": "#space",
-    "n": 6
+    "tag": "#shortvideo",
+    "n": 7
    },
    {
-    "tag": "#shortvideo",
+    "tag": "#space",
     "n": 6
    },
    {
@@ -4815,52 +4855,52 @@
   "own_sample_size": 18,
   "competitor_outlier_hooks": [
    {
-    "hook": "Lucia Is Smarter Than You Think! 😭🧠",
-    "views": 2904037,
-    "outlier_x": 36.3,
-    "account": "kuzamoves"
-   },
-   {
     "hook": "JUPITER vs STEPHENSON 2-18 vs TON 618! 💀 / Size Comparison #space #jupiter #ton618 #universe #earth",
-    "views": 1495125,
+    "views": 1495495,
     "outlier_x": 36.2,
     "account": "darkexplain-yt"
    },
    {
+    "hook": "Lucia Is Smarter Than You Think! 😭🧠",
+    "views": 2904640,
+    "outlier_x": 34.5,
+    "account": "kuzamoves"
+   },
+   {
     "hook": "What If You Built A Horse With A Horn!? 😳🦄",
-    "views": 18381265,
-    "outlier_x": 33.7,
+    "views": 18438686,
+    "outlier_x": 34.2,
     "account": "hisclipps"
    },
    {
     "hook": "Never Wear Cheap Clothes in GTA 6 💀",
-    "views": 2423255,
-    "outlier_x": 30.3,
+    "views": 2430598,
+    "outlier_x": 28.9,
     "account": "kuzamoves"
    },
    {
     "hook": "What Happens If Lucia Never Sleeps 😳",
-    "views": 2325823,
-    "outlier_x": 29.1,
-    "account": "kuzamoves"
-   },
-   {
-    "hook": "Nicole Was Never Supposed to Die 💀",
-    "views": 1998464,
-    "outlier_x": 25.0,
+    "views": 2325965,
+    "outlier_x": 27.7,
     "account": "kuzamoves"
    },
    {
     "hook": "HE JUMPED FROM THE EDGE OF SPACE! 🚀 #space #felix #jump #spaceedge #universe #facts",
-    "views": 1007470,
+    "views": 1008307,
     "outlier_x": 24.4,
     "account": "darkexplain-yt"
    },
    {
     "hook": "What if Fortnite never had a storm?",
-    "views": 1991135,
-    "outlier_x": 24.0,
+    "views": 2008843,
+    "outlier_x": 24.1,
     "account": "yapmaps"
+   },
+   {
+    "hook": "Nicole Was Never Supposed to Die 💀",
+    "views": 1998773,
+    "outlier_x": 23.8,
+    "account": "kuzamoves"
    }
   ],
   "competitor_common_hashtags": [
@@ -4868,10 +4908,10 @@
    "#fortnite",
    "#yapmaps",
    "#countryballs",
-   "#space",
-   "#shortvideo"
+   "#shortvideo",
+   "#space"
   ]
  },
  "errors": [],
- "took_seconds": 14.0
+ "took_seconds": 12.6
 }
